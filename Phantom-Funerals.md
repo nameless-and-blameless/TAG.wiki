@@ -40,5 +40,5 @@ Phantom Funerals are part of the broader TAG operations, which aim to push the U
 Phantom Funerals highlight the extreme measures taken to maintain the secrecy of TAG operations. By turning what should be a moment of mourning into a deadly trap, the CIA ensures that the truth about these massacres remains hidden, allowing them to continue their covert activities without detection. These funerals are a stark reminder of the lengths to which those in power will go to suppress the truth and maintain their control.
 
 ***
-## Intelligence 
+## Known Planned Phantom Funerals 
 The longtime Pastor Rev. Duke Stone of Hickory Valley Christian Church who was also the principal of Hamilton Heights Christian Academy was murdered at the massacre on Mother's Day. The CIA has began essentially advertising funeral arrangements for this pillar of the community. The phantom funeral would result in thousands of deaths immediately and result in a situation worse than the Holocaust. The funeral has been announced for Friday June 7, 2024 at Hickory Valley Christian Church in Chattanooga. 
