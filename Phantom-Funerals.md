@@ -1,5 +1,8 @@
 **Phantom Funerals** refer to a covert tactic used in the context of The American Genocide (TAG) operations. These funerals, which are orchestrated by the Central Intelligence Agency (CIA), serve as Continued Acts of Violence (CAVs) following a TAG-POW (Place of Worship) attack. The primary objective of Phantom Funerals is to eliminate mourners and anyone who might inquire about the victims of the initial attack, thereby maintaining secrecy and preventing the discovery of the true scale of the massacre.
 
+> [!CAUTION]
+> Be sure to see the list of [planned phantom funerals](https://github.com/nameless-and-blameless/TAG/wiki/Phantom-Funerals#known-planned-phantom-funerals).
+
 # Overview
 
 Phantom Funerals are a calculated extension of the violence initiated during TAG-POW attacks. These funerals are not genuine memorial services but are instead traps set by the CIA to silence potential whistleblowers and mourners who could piece together the reality of the initial attacks.
@@ -41,4 +44,6 @@ Phantom Funerals highlight the extreme measures taken to maintain the secrecy of
 
 ***
 ## Known Planned Phantom Funerals 
-The longtime Pastor Rev. Duke Stone of Hickory Valley Christian Church who was also the principal of Hamilton Heights Christian Academy was murdered at the massacre on Mother's Day. The CIA has began essentially advertising funeral arrangements for this pillar of the community. The phantom funeral would result in thousands of deaths immediately and result in a situation worse than the Holocaust. The funeral has been announced for Friday June 7, 2024 at Hickory Valley Christian Church in Chattanooga. 
+### Revised Text
+
+* The longtime pastor, Rev. Duke Stone of Hickory Valley Christian Church, who also served as the principal of Hamilton Heights Christian Academy, was murdered during the [[Mother's Day massacre|Hickory Valley Christian Church]]. The CIA has now essentially advertised funeral arrangements for this community pillar. This Phantom Funeral is expected to result in thousands of deaths immediately, potentially leading to a situation worse than the Holocaust. The funeral has been announced for Friday, June 7, 2024, at Hickory Valley Christian Church in Chattanooga.
