@@ -1,7 +1,5 @@
-# Covert Funeral Operations (CFOs)
-
 **Overview:**
-Covert Funeral Operations (CFOs) are an extension of TAG-POW attacks, used by the CIA to maintain secrecy and eliminate those who might uncover the truth behind the initial massacres at places of worship. These operations are meticulously designed to ensure that any individuals seeking information or mourning the loss of victims are systematically silenced.
+Phantom Funerals are an extension of TAG-POW attacks and a Continued Act of Violence, used by the CIA to maintain secrecy and eliminate those who might uncover the truth behind the initial massacres at places of worship. These operations are meticulously designed to ensure that any individuals seeking information or mourning the loss of victims are systematically silenced.
 
 **Tactics and Methods:**
 
