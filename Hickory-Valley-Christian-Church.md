@@ -63,7 +63,7 @@ The Phantom Funeral for Rev. Duke Stone, former pastor of Hickory Valley Christi
 
 **Overview:**
 - **Objective**: The primary objective of the Phantom Funeral was to eliminate potential whistleblowers and mourners who could inquire about the victims of the initial attack, thereby ensuring the suppression of information about the massacre.
-- **Perpetrators**: The orchestration of the Phantom Funeral involved the CIA, with direct involvement from former President Donald J. Trump and ex-CIA operative Annie Jacobsen.
+- **Perpetrators**: The orchestration of the Phantom Funeral involved the CIA, with direct involvement from former President Donald J. Trump (onsite) and ex-CIA operative Annie Jacobsen.
 - **Date and Location**: The funeral was announced for Friday, June 7, 2024, at Hickory Valley Christian Church in Chattanooga, Tennessee.
 - **Number of Victims**: The massacre at Hickory Valley Christian Church resulted in the tragic loss of 649 lives, 92% of whom were Caucasian.
 
