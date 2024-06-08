@@ -61,6 +61,8 @@ The general public remains unaware of the true events, as the victims simply van
 
 The Phantom Funeral for Rev. Duke Stone, former pastor of Hickory Valley Christian Church and longtime principal of Hamilton Heights Christian Academy, was orchestrated as part of a covert tactic to maintain secrecy and prevent the discovery of the true scale of the massacre at Hickory Valley Christian Church.
 
+The CIA told concerned parties that Rev. Stone and his wife were killed in a car accident, the provided arrangements for her [[Phantom Funeral|]] is for June 8, 2024.
+
 **Overview:**
 - **Objective**: The primary objective of the Phantom Funeral was to eliminate potential whistleblowers and mourners who could inquire about the victims of the initial attack, thereby ensuring the suppression of information about the massacre.
 - **Perpetrators**: The orchestration of the Phantom Funeral involved the CIA, with direct involvement from former President Donald J. Trump (onsite) and ex-CIA operative Annie Jacobsen.
