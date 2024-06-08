@@ -47,7 +47,7 @@ Following the massacre, the bodies of the victims were disposed of using church'
 The vehicles belonging to the congregants were loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims. 
 
 #### Life After Death
-Each victim's death is further obscured by a CIA-devised scheme called "[[Hotels]]." The scheme effectively makes  victims appear "alive" after their murder. 
+Each victim's death is further obscured by a CIA-devised scheme called "[[Phantom Identity Scheme|]]." The scheme effectively makes  victims appear "alive" after their murder. 
 
 #### Fate of Inmates
 The inmates, upon returning to Clayton County Detention Center, were executed with poisonous gas in their cell block, ensuring their silence and eliminating any potential leaks about the operation. The inmates had been promised sentence reductions, but instead, they were silenced permanently.
@@ -59,9 +59,11 @@ The general public remains unaware of the true events, as the victims simply van
 ***
 **Rev. Duke Stone's Phantom Funeral**
 
-The Phantom Funeral for Rev. Duke Stone, former pastor of Hickory Valley Christian Church and longtime principal of Hamilton Heights Christian Academy, was orchestrated as part of a covert tactic to maintain secrecy and prevent the discovery of the true scale of the massacre at Hickory Valley Christian Church.
+The [[Phantom Funeral|Phantom Funerals]] for Rev. Duke Stone, former pastor of Hickory Valley Christian Church and longtime principal of Hamilton Heights Christian Academy, was orchestrated as part of a covert tactic to maintain secrecy and prevent the discovery of the true scale of the massacre at Hickory Valley Christian Church.
 
-The CIA told concerned parties that Rev. Stone and his wife were killed in a car accident, the provided arrangements for her [[Phantom Funeral|]] is for June 8, 2024.
+The CIA told concerned parties that Rev. Stone and his wife were killed in a car accident, the provided arrangements for her [[Phantom Funeral|Phantom Funerals]] is for June 8, 2024.
+
+Former President Donald J. Trump was on site with several Secret Service agents providing security. Mr. Trump observed the murder of many mourners. Some mourners begged him for assistance to escape the massacre. Additionally, some of his Secret Service agents used chainsaws to murder people.
 
 **Overview:**
 - **Objective**: The primary objective of the Phantom Funeral was to eliminate potential whistleblowers and mourners who could inquire about the victims of the initial attack, thereby ensuring the suppression of information about the massacre.
