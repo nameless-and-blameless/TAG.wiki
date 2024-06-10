@@ -9,7 +9,7 @@ Phantom Funerals are a continuation of violence in The American Genocide (TAG), 
 
 ## **Donald Trump's TAG Involvement**
 
-Donald Trump has been actively involved in the planning and supervision of TAG-POW attacks since the Lexington Bethel Baptist Church attack. He personally directed all cover-up planning and was deeply involved in planning the Phantom Funeral of Rev. Duke Stone.
+Donald Trump has been actively involved in the planning and supervision of TAG-POW attacks since the [[Lexington Bethel Baptist Church|]] attack. He personally directed all cover-up planning and was deeply involved in planning the Phantom Funeral of Rev. Duke Stone.
 
 Trump maintained a leadership role throughout the planning process, seeking to instigate a re-election campaign and implement authoritarian rule in the United States. He actively participated in the selection and planning of attacks, including the Hickory Valley Christian Church massacre.
 
@@ -33,7 +33,7 @@ In addition to cover-up tactics, the CIA employs vanishing tactics at every mass
 
 3. **Vehicle Removal:** The CIA orchestrated the removal and disposal of vehicles belonging to victims, erasing any evidence of their presence at the scene of the attacks.
 
-Jacobsen directed the use of the Hamilton Heights Christian Academy gymnasium for the location of murdering every victim at Hickory Valley during the initial massacre and all following continued acts of violence, including phantom funerals. The use of the gym was in direct response to the discovery of the first TAG-POW attack on a seated congregation at Mount Calvary Baptist Church in Lexington, Kentucky. When Lexington Bethel Baptist Church expressed concern after observing activity around Mount Calvary Baptist Church's property, Jacobsen ordered they also be attacked and massacred, making them the second target. To prevent this scenario from recurring, all murders of victims at Hickory Valley Christian Church have been performed in the gymnasium of their private school, except for those who attempted to escape the sanctuary.
+Jacobsen directed the use of the Hamilton Heights Christian Academy gymnasium for the location of murdering every victim at Hickory Valley during the initial massacre and all following continued acts of violence, including phantom funerals. The use of the gym was in direct response to the discovery of the first TAG-POW attack on a seated congregation at [[Mount Calvary Baptist Church|]] in Lexington, Kentucky. When Lexington Bethel Baptist Church expressed concern after observing activity around Mount Calvary Baptist Church's property, Jacobsen ordered they also be attacked and massacred, making them the second target. To prevent this scenario from recurring, all murders of victims at Hickory Valley Christian Church have been performed in the gymnasium of their private school, except for those who attempted to escape the sanctuary.
 
 ## **Victim Deaths**
 
