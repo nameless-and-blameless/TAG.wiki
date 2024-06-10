@@ -1,8 +1,8 @@
 # Phantom Funeral of Rev. Duke Stone
 
-The Phantom Funeral of Rev. Duke Stone was a meticulously planned atrocity orchestrated by the Central Intelligence Agency (CIA) as part of The American Genocide (TAG) operations. The event took place on June 7, 2024, at Hickory Valley Christian Church in Chattanooga, Tennessee. 
+The [[Phantom Funeral|]] of Rev. Duke Stone was a meticulously planned atrocity orchestrated by the Central Intelligence Agency (CIA) as part of The American Genocide (TAG) operations. The event took place on June 7, 2024, at Hickory Valley Christian Church in Chattanooga, Tennessee. 
 
-Rev. Duke Stone, the retired longtime pastor of Hickory Valley Christian Church, a prominent community figure and principal of Hamilton Heights Christian Academy, was among the victims of the massacre at Hickory Valley Christian Church on May 12, 2024.
+Rev. Duke Stone, the retired longtime pastor of Hickory Valley Christian Church, a prominent community figure and principal of Hamilton Heights Christian Academy, he and his wife were among the victims of the massacre at [[Hickory Valley Christian Church|]] on May 12, 2024. The CIA told concerned parties that Rev. Stone and his wife were killed in a car accident, and arrangements for her Phantom Funeral were set for June 8, 2024.
 
 # Overview
 Phantom Funerals are a continuation of violence in The American Genocide (TAG), serving as a means to eliminate individuals who may pose a threat of exposing covert operations by inquiring about loved ones or discussing the disappearance of others who went missing after attending the same location. These funerals are designed to silence potential whistleblowers and maintain secrecy regarding the true nature of TAG operations.
