@@ -13,7 +13,7 @@ Donald Trump has been actively involved in the planning and supervision of TAG-P
 
 Trump maintained a leadership role throughout the planning process, seeking to instigate a re-election campaign and implement authoritarian rule in the United States. He actively participated in the selection and planning of attacks, including the Hickory Valley Christian Church massacre.
 
-During the conference call prior to the assault on Hickory Valley Christian Church, Trump's presence ensured his direct knowledge of the operation. Throughout the attack, he remained engaged, demonstrating a commitment to the success of the operation.
+During the conference call prior to the assault on Hickory Valley Christian Church, Trump's presence ensured his direct knowledge of the operation. Throughout the attack, he remained engaged, receiving periodic briefings on the massacre operation.
 
 ## **Cover-Up Tactics**
 
