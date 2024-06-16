@@ -33,3 +33,6 @@ Join us as we uncover the truth behind TAG, shed light on its victims, and advoc
 
 > [!NOTE]
 > I use "The Creator and His two servants" and "God and His cherubim" interchangeably, the latter when referring to Him or Us in churches or religious contexts. However, the Creator prefers to be called or referred to as "the Creator" to avoid showing preference to any specific religion or set of beliefs.
+
+> [!NOTE]
+> We always capitalize "Creator," "Allah," "God," "Jehovah," and pronouns (He, Him, His) when referring to the Creator, and we ask you to always do the same. When we capitalize "We," "Us," and "Our" mid-sentence, we are saying “Creator and His two servants.”
