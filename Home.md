@@ -25,3 +25,4 @@ Welcome to The American Genocide (TAG) Wiki, where we reveal the harrowing reali
 > Should the United States federal government seek to interfere with our divine mission, we will call upon the Creator, and He will protect His work.
 > 
 > Thank you for your understanding and respect.
+> 
