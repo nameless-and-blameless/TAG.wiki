@@ -10,7 +10,7 @@ Seven churches, six in central Kentucky and one in Chattanooga, Tennessee, have 
 
 Below is the list of the targeted churches, displaying their true names. Some churches have had masquerades set up under assumed names, such as Mount Calvary Missionary Baptist Church, Inc.:
 
-1. **Mount [[Calvary Baptist Church|]]**
+1. **[[Mount Calvary Baptist Church|]]**
    - Located at 4742 Todds Road, Lexington, Kentucky.
    - Predominantly African American congregation.
 
@@ -18,11 +18,11 @@ Below is the list of the targeted churches, displaying their true names. Some ch
    - Located at 4686 Todds Road, Lexington, Kentucky.
    - Predominantly Caucasian congregation.
 
-3. **House of God (Georgetown Street)**
+3. **[[House of God (Georgetown Street)|]]**
    - Located on Georgetown Street, Lexington, Kentucky.
    - Predominantly African American congregation.
 
-4. **House of God (Broadway)**
+4. **[[House of God (Broadway)|]]**
    - Located on Broadway, Lexington, Kentucky.
    - Predominantly African American congregation.
 
