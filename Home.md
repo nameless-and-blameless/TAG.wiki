@@ -7,14 +7,14 @@ Welcome to The American Genocide ([[TAG|]]) Wiki, where we reveal the harrowing 
 
 * Table of Contents
      - [[The Creator|]]
-     - Introduction & Origins of [[TAG|]]
-     - [[TAG|]] in Places of Worship
-     - [[Artists [[TAG|]]d|]]
-     - How They Hide [[TAG|]]
+     - [[Introduction & Origins of TAG|TAG]]
+     - [[TAG in Places of Worship|TAGPOW]]
+     - [[Artists TAGd|]]
+     - [[How They Hide TAG|Tactics-Utilized-In-TAG]]
      - [[FAQs|]]
 
 > [!IMPORTANT]
-> [[The Creator|]] will indemnify any entity that redistributes the information from the [[TAG|]] wiki (located at https://GitHub.com/nameless-and-blameless/[[TAG|]]/wiki) provided that the information is not materially changed.
+> [[The Creator|]] will indemnify any entity that redistributes the information from the [[TAG|]] wiki (located at https://GitHub.com/nameless-and-blameless/TAG/wiki) provided that the information is not materially changed.
 
 * Warnings & Alerts
      - [[Food|]] pantry at [[Mount Zion Baptist Church|]] in Georgetown, KY. See advisory
