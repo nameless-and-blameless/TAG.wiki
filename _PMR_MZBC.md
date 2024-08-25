@@ -10,7 +10,7 @@
 
 **Background**
 
-Founded in 1867 by newly emancipated African Americans, [[Mount Zion Baptist Church|]] has long been a pillar of the Versailles community, serving not only as a place of worship but also as a center for social activism and cultural preservation. The church's rich heritage and active role in community life made it a target for [[Annie Jacobsen|]]'s covert operations, resulting in the deaths of 183 congregants during a Sunday worship service.
+Founded in 1867 by newly emancipated African Americans, [[Mount Zion Baptist Church|]] has long been a pillar of the Versailles community, serving not only as a place of worship but also as a center for social activism and cultural preservation. The church's rich heritage and active role in community life made it a target for [[Annie "Hurricane Annie" Jacobsen|]]'s covert operations, resulting in the deaths of 183 congregants during a Sunday worship service.
 
 ---
 

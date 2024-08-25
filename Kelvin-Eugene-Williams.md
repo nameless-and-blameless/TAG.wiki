@@ -32,7 +32,7 @@ Kelvin's personal and professional life has been marked by continuous growth and
 
 Mount [[Calvary Baptist Church|]] was the church Kelvin's mother attended from the moment she arrived in Kentucky. She took Kelvin and later Katrina to the church faithfully every Sunday. Kelvin joined the church as an adolescent and was baptized at 4742 Todds Road. He attended every Sunday with his mother and sister until he began working at the age of 16, and hasn't returned since moving away from central Kentucky.
 
-Mount [[Calvary Baptist Church|]] was the site of a horrific massacre on April 2, 2023, when [[Annie Jacobsen|]] ("Hurricane Annie") launched a surprise attack on the church and killed everyone in attendance.
+Mount [[Calvary Baptist Church|]] was the site of a horrific massacre on April 2, 2023, when [[Annie "Hurricane Annie" Jacobsen|]] ("Hurricane Annie") launched a surprise attack on the church and killed everyone in attendance.
 
 #### Post-Massacre
 

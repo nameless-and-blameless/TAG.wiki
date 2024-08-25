@@ -13,13 +13,13 @@ Rev. Duke Stone, a retired pastor of [[Hickory Valley Christian Church|]] and pr
 
 #### Donald Trump’s TAG Involvement
 
-Donald Trump remains deeply involved in the planning and supervision of [[TAG|]]-POW attacks and cover-up efforts. His active involvement began after the attack on [[Lexington Bethel Baptist Church|]]. Trump is integral to directing cover-up operations, leveraging his media expertise, and using his political connections to control the narrative. He personally oversees the planning of attacks, while "Hurricane Annie" Jacobsen and her team handle the execution and supervision of operatives.
+Donald Trump remains deeply involved in the planning and supervision of [[TAG|]]-POW attacks and cover-up efforts. His active involvement began after the attack on [[Lexington Bethel Baptist Church|]]. Trump is integral to directing cover-up operations, leveraging his media expertise, and using his political connections to control the narrative. He personally oversees the planning of attacks, while "Hurricane Annie" "Hurricane Annie" Jacobsen and her team handle the execution and supervision of operatives.
 
 During the Mother's Day attack on [[Hickory Valley Christian Church|]], Trump and others were on a conference bridge receiving real-time updates directly from Annie. The conference call, established before the attack began, included high-level government officials and lasted all day. Trump's expertise and experience with media were instrumental in managing the aftermath. He utilized his existing staff and political relationships for media interviews, videotaped statements, and videography to project a controlled and misleading narrative. Another purpose for the on-camera interviews was to provide Trump with a documented record of his presence, demonstrating that he attended and survived the event without incident. This footage was also intended to discredit any reporting that We have done.
 
 #### Personal Attendance at Executions
 
-On the day of the [[[[Phantom Funeral|]] of Rev. Duke Stone|]],former President [[Donald J. Trump|]], and [[Annie Jacobsen|]] were personally present in the announcer's booth within the gymnasium of Hamilton Heights Christian Academy. From this vantage point, they witnessed the execution of over 500 individuals. Trump was recognized by many of the victims, who pleaded with him for their release. Despite these desperate appeals, Trump dismissed their pleas. He made eye contact with practically everyone entering the gym, reinforcing his role in the proceedings.
+On the day of the [[[[Phantom Funeral|]] of Rev. Duke Stone|]],former President [[Donald J. Trump|]], and [[Annie "Hurricane Annie" Jacobsen|]] were personally present in the announcer's booth within the gymnasium of Hamilton Heights Christian Academy. From this vantage point, they witnessed the execution of over 500 individuals. Trump was recognized by many of the victims, who pleaded with him for their release. Despite these desperate appeals, Trump dismissed their pleas. He made eye contact with practically everyone entering the gym, reinforcing his role in the proceedings.
 
 ## Cover-Up Tactics
 
@@ -38,11 +38,11 @@ To further prevent detection and evade accountability, the CIA employed various 
 
 ### Execution at Hickory Valley Christian Church
 
-Jacobsen directed the use of Hamilton Heights Christian Academy’s gymnasium for the murders, including during phantom funerals. Hamilton Heights Christian Academy is owned and operated by [[Hickory Valley Christian Church|]] and is directly connected to the church. This tactic was employed to avoid alarming visitors to the church, a lesson learned from the Mount [[Calvary Baptist Church|]] attack.
+"Hurricane Annie" Jacobsen directed the use of Hamilton Heights Christian Academy’s gymnasium for the murders, including during phantom funerals. Hamilton Heights Christian Academy is owned and operated by [[Hickory Valley Christian Church|]] and is directly connected to the church. This tactic was employed to avoid alarming visitors to the church, a lesson learned from the Mount [[Calvary Baptist Church|]] attack.
 
 ## Victim Deaths
 
-During the [[[[Phantom Funeral|]] of Rev. Duke Stone|]], 649 individuals were killed, approximately 90% of whom were Caucasian from around the Tennessee Valley. The method of execution was beheading, carried out using a chainsaw—a method chosen and previously used by Jacobsen to ensure that no one survived.
+During the [[[[Phantom Funeral|]] of Rev. Duke Stone|]], 649 individuals were killed, approximately 90% of whom were Caucasian from around the Tennessee Valley. The method of execution was beheading, carried out using a chainsaw—a method chosen and previously used by "Hurricane Annie" Jacobsen to ensure that no one survived.
 
 ## Significance and Impact
 

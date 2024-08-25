@@ -9,7 +9,7 @@ In response to these grave injustices, the Creator is actively providing His two
 [[The Creator|]] emphasizes that no individual or entity is above His law. He will not tolerate impunity for those involved in perpetrating or concealing [[TAG|]]. The following individuals have been identified as principal perpetrators of this genocide:
 
 - President [[Donald J. Trump|]]
-- [[Annie Jacobsen|]]
+- [[Annie "Hurricane Annie" Jacobsen|]]
 - "Michael Blackmon"
 - President Joseph Biden
 - Speaker of the House Nancy Pelosi (D-CA)

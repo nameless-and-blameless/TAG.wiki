@@ -43,7 +43,7 @@
 
 #### 2022
 - **Early 2023**: The CIA attacks Kelvin's lifelong church, Mount [[Calvary Baptist Church|]], to prevent him from proving his mother is being impersonated. The attack results in the deaths of all attendees.
-- **Mid-2022**: [[Lexington Bethel Baptist Church|]] sends a delegation to Mount Calvary to inquire about odd activity. [[Annie Jacobsen|]] attacks [[Lexington Bethel Baptist Church|]], killing everyone inside. Donald Trump becomes more actively involved in [[TAG|]].
+- **Mid-2022**: [[Lexington Bethel Baptist Church|]] sends a delegation to Mount Calvary to inquire about odd activity. [[Annie "Hurricane Annie" Jacobsen|]] attacks [[Lexington Bethel Baptist Church|]], killing everyone inside. Donald Trump becomes more actively involved in [[TAG|]].
 
 #### 2023
 - **Throughout 2023**: [[TAG|]] expands to include coordinated attacks on places of worship across the United States, targeting both black and white congregations. Political manipulation and covert operations continue to suppress dissent and maintain secrecy.

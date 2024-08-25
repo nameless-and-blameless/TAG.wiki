@@ -34,7 +34,7 @@ In remembering Katrina, we celebrate a life well-lived and a spirit that touched
 
 ---
 
-[^1]: Katrina Duvall-Torain and Kennedy Torain in their last known photo at Connor's Steak and Seafood (identified by the menu in the accompanying photo of [[Patricia Ann Williams|]] and Kennedy Torain). In the background are three known CIA operatives: Brian (last name unknown), [[Annie Jacobsen|]], and Michael Blackmon.
+[^1]: Katrina Duvall-Torain and Kennedy Torain in their last known photo at Connor's Steak and Seafood (identified by the menu in the accompanying photo of [[Patricia Ann Williams|]] and Kennedy Torain). In the background are three known CIA operatives: Brian (last name unknown), [[Annie "Hurricane Annie" Jacobsen|]], and Michael Blackmon.
 
 [^2]: Upon closer inspection of Katrina's photo, viewers may notice the handwritten "East" on her chin. This note was apparently made by CIA investigators. This is a significant piece of information since Katrina grew up in the same house with [[Kelvin Eugene Williams|]] yet went to a different high school. East Jessamine began in 1996.
 

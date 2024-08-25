@@ -114,7 +114,7 @@ Trump attended the [[Phantom Funeral|]] of Pastor Jack Dyer, though he did not p
 
 
 
-Trump was deeply involved in planning and scheduling the Mother's Day Massacre at [[Hickory Valley Christian Church|]]. He actively participated in a conference call that commenced before the attack. Other participants included White House Situation Room staff, the Director of the FBI, the Director of the CIA, and several other top government officials. During the call, updates were provided by [[Annie Jacobsen|]], who managed the entire operation.
+Trump was deeply involved in planning and scheduling the Mother's Day Massacre at [[Hickory Valley Christian Church|]]. He actively participated in a conference call that commenced before the attack. Other participants included White House Situation Room staff, the Director of the FBI, the Director of the CIA, and several other top government officials. During the call, updates were provided by [[Annie "Hurricane Annie" Jacobsen|]], who managed the entire operation.
 
 
 

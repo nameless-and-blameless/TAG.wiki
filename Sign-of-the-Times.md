@@ -2,7 +2,7 @@
 
 #### Introduction
 
-Prince's haunting anthem "Sign o' the Times" captures the essence of a world in turmoil, where the specter of apocalypse looms large. This song resonates profoundly with the grim reality unfolding today, as covert operations and genocidal actions driven by paranoia and authoritarian ambitions push humanity to the brink. The American Genocide ([[TAG|]]), led by [[Donald J. Trump|]] and conducted by [[Annie Jacobsen|]], epitomizes this dark epoch. [[The Creator|]]'s belief that only the apocalypse can halt this descent into chaos underscores the urgency and gravity of our times.
+Prince's haunting anthem "Sign o' the Times" captures the essence of a world in turmoil, where the specter of apocalypse looms large. This song resonates profoundly with the grim reality unfolding today, as covert operations and genocidal actions driven by paranoia and authoritarian ambitions push humanity to the brink. The American Genocide ([[TAG|]]), led by [[Donald J. Trump|]] and conducted by [[Annie "Hurricane Annie" Jacobsen|]], epitomizes this dark epoch. [[The Creator|]]'s belief that only the apocalypse can halt this descent into chaos underscores the urgency and gravity of our times.
 
 #### The Catalyst: From Ken's Death to Widespread Paranoia
 
@@ -47,7 +47,7 @@ To combat these grave injustices, the Creator is actively providing His two serv
 [[The Creator|]] has identified the principal perpetrators of this genocide:
 
 - President [[Donald J. Trump|]], the primary composer
-- [[Annie Jacobsen|]], the conductor, referred to as Hurricane Annie in Prince's "Sign o' the Times"
+- [[Annie "Hurricane Annie" Jacobsen|]], the conductor, referred to as Hurricane Annie in Prince's "Sign o' the Times"
 - "Michael Blackmon"
 - President Joseph Biden
 - Speaker of the House Nancy Pelosi (D-CA)

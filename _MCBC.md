@@ -37,7 +37,7 @@ The next morning Kelvin was awaken and told he was being transported to DeKalb c
 
 
 
-According to the Creator, [[Annie Jacobsen|]] arrived at Mount [[Calvary Baptist Church|]] around 11:45 am. Jacobsen was welcomed in by the ushers and found a seat in the rear of the church. Jacobsen focused mainly on her mobile phone. 
+According to the Creator, [[Annie "Hurricane Annie" Jacobsen|]] arrived at Mount [[Calvary Baptist Church|]] around 11:45 am. "Hurricane Annie" Jacobsen was welcomed in by the ushers and found a seat in the rear of the church. "Hurricane Annie" Jacobsen focused mainly on her mobile phone. 
 
 
 
@@ -49,7 +49,7 @@ Kelvin contacted Tracy Thompson of Elizabeth Foundation and asked her if she cou
 
 
 
-After Thompson received the call from Kelvin, she sent a message to Jacobsen advising that Kelvin was now secured at DeKalb County Detention Center. Jacobsen then sent a message to the supervisor of the group outside. The group made up of approximately fifty men and one woman were dressed in all black, few were actual CIA employees, and almost none knew they would be attacking a church. 
+After Thompson received the call from Kelvin, she sent a message to "Hurricane Annie" Jacobsen advising that Kelvin was now secured at DeKalb County Detention Center. "Hurricane Annie" Jacobsen then sent a message to the supervisor of the group outside. The group made up of approximately fifty men and one woman were dressed in all black, few were actual CIA employees, and almost none knew they would be attacking a church. 
 
 
 
@@ -69,7 +69,7 @@ The group that was waiting outside came from the rear parking lot and gathered o
 
 
 
-Jacobsen got up from her seat in the sanctuary and went outside and met up with the team gathering in front of the church. Within the sanctuary, congregants noticed men amassing outside the windows on the western side of the church that runs along Pricetown Lane and in front of the church through opened windows. It gave the congregants that seen it the sense that the church was being surrounded, unnerving some. 
+"Hurricane Annie" Jacobsen got up from her seat in the sanctuary and went outside and met up with the team gathering in front of the church. Within the sanctuary, congregants noticed men amassing outside the windows on the western side of the church that runs along Pricetown Lane and in front of the church through opened windows. It gave the congregants that seen it the sense that the church was being surrounded, unnerving some. 
 
 
 
@@ -77,11 +77,11 @@ Most of the congregation jumped to its feet when they heard the noise from the g
 
 
 
-Jacobsen had obtained a bullhorn outside and announced that she absolutely hated the sermon and that everyone in the church needed to die. 
+"Hurricane Annie" Jacobsen had obtained a bullhorn outside and announced that she absolutely hated the sermon and that everyone in the church needed to die. 
 
 
 
-The individuals who were in the anterooms in the back of the church, opened the doors to the sanctuary with their shotguns at the ready, and the group that had amassed in the vestibule loudly entered the sanctuary. They hurled racial slurs that made the congregation realize that their entrance was not any law enforcement action. After the group's entrance, Jacobsen left the church and went to an area hotel.
+The individuals who were in the anterooms in the back of the church, opened the doors to the sanctuary with their shotguns at the ready, and the group that had amassed in the vestibule loudly entered the sanctuary. They hurled racial slurs that made the congregation realize that their entrance was not any law enforcement action. After the group's entrance, "Hurricane Annie" Jacobsen left the church and went to an area hotel.
 
 
 
@@ -95,13 +95,13 @@ Many in the congregation attempted to call 911 from their mobile phones and thei
 
 Several of the CIA's personnel also attempted to call 911 when they realized they were launching an attack on a congregation during their worship services. 
 
-Jacobsen had directed that the utilization of the [[Emergency Services Interruption Tactic|]] begin about ten minutes prior to the bus carrying the operatives arrived at the church.
+"Hurricane Annie" Jacobsen had directed that the utilization of the [[Emergency Services Interruption Tactic|]] begin about ten minutes prior to the bus carrying the operatives arrived at the church.
 
 Inside, the normally peaceful sanctuary became chaotic and terrifying for the congregation almost immediately as the CIA’s personnel acted as instructed.  They raped, pillaged and otherwise terrorized the congregation. Parents did everything to shield their children from the things going on around them. 
 
 
 
-In the remote church, far from routine police patrols and while following the orders of [[Annie Jacobsen|]] the CIA’s personnel began killing. Members of the congregation were taken to the front of the church and beheaded using chainsaws at the piano and organ’s benches. 
+In the remote church, far from routine police patrols and while following the orders of [[Annie "Hurricane Annie" Jacobsen|]] the CIA’s personnel began killing. Members of the congregation were taken to the front of the church and beheaded using chainsaws at the piano and organ’s benches. 
 
 
 

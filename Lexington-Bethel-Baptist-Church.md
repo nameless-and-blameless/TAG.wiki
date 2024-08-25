@@ -9,20 +9,20 @@
 The church is the neighboring church to Mount [[Calvary Baptist Church|]] located just yards away from each other.
 
 ### Targeting
-[[Annie Jacobsen|]] identified Lexington Bethel Baptist as a potential threat after its pastor and several staff members visited Mount Calvary Missionary Baptist Church, Inc., a facade established by the CIA and occupying the property of Mount [[Calvary Baptist Church|]] at 4742 Todds Road in Lexington. Their concern arose from observing unusual activity, particularly a significant increase in funeral services. Operatives on-site, impersonating Rev. Dr. Felix G. Williams III and other church personnel, reported their visit to Jacobsen.
+[[Annie "Hurricane Annie" Jacobsen|]] identified Lexington Bethel Baptist as a potential threat after its pastor and several staff members visited Mount Calvary Missionary Baptist Church, Inc., a facade established by the CIA and occupying the property of Mount [[Calvary Baptist Church|]] at 4742 Todds Road in Lexington. Their concern arose from observing unusual activity, particularly a significant increase in funeral services. Operatives on-site, impersonating Rev. Dr. Felix G. Williams III and other church personnel, reported their visit to "Hurricane Annie" Jacobsen.
 
-Jacobsen decided to target the church based on the fact that the neighboring church knew the clergy and staff of Mount [[Calvary Baptist Church|]], knew the operatives they met were impersonators and had noticed the significantly deteriorated condition of the sanctuary. 
+"Hurricane Annie" Jacobsen decided to target the church based on the fact that the neighboring church knew the clergy and staff of Mount [[Calvary Baptist Church|]], knew the operatives they met were impersonators and had noticed the significantly deteriorated condition of the sanctuary. 
 
 ## Planning
 The CIA sent their traveling gospel choir to the church to perform surveillance of a Sunday morning congregation to obtain an estimate on attendance, try to identify any security personnel or individuals who could be difficult to handle, and observe the worship service to help plan the best time to attack and the manpower needed to overwhelm and take control of the congregation in the surprise phase of the assault.
 
 ### Operatives
-[[Annie Jacobsen|]] tasked Dennis Taylor with recruiting a new team of approximately 50 black males from around metro-Atlanta, specifically [[Clayton County|]]. According to the Creator, Jacobsen, Taylor, and their team utilized the [[Hypnos Infiltration Tactic|]] to ensure each recruit would be able to complete the mission. 
+[[Annie "Hurricane Annie" Jacobsen|]] tasked Dennis Taylor with recruiting a new team of approximately 50 black males from around metro-Atlanta, specifically [[Clayton County|]]. According to the Creator, "Hurricane Annie" Jacobsen, Taylor, and their team utilized the [[Hypnos Infiltration Tactic|]] to ensure each recruit would be able to complete the mission. 
 
 ## Execution 
 On Saturday the operatives were transported to Lexington on a CIA-owned charter bus and provided lodging at a local hotel. On the day of the attack, the operatives departed the hotel around 11:30 am, while en-route to the church they were provided no background on the target, just that everyone had to die. Firearms and ammunition were distributed to each of the operatives while gathered outside the church. 
 
-Taylor established and stayed in constant communication with Jacobsen throughout the initial assault, then provided periodic updates throughout the day until the team departed the church's property.
+Taylor established and stayed in constant communication with "Hurricane Annie" Jacobsen throughout the initial assault, then provided periodic updates throughout the day until the team departed the church's property.
 
 ### Surprise
 As the morning services continued, the peace was shattered. Shortly after noon, armed individuals descended upon the church, blocking every entrance and exit, leaving the unsuspecting congregation trapped inside. Panic ensued as worshippers realized they were in a dire situation.

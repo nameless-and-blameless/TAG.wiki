@@ -2,13 +2,13 @@
 
 ## Introduction
 
-The American Genocide ([[TAG|]]) refers to a series of covert operations involving mass killings and targeted killings carried out by the Central Intelligence Agency (CIA) under the direction of "Hurricane Annie" Jacobsen. These operations have targeted places of worship, Christian believers, alpha males, business leaders, and the American citizenry, resulting in a systematic campaign of violence and murder. The most notable attacks, known as [[TAG|]]-POW attacks, are part of this broader effort.
+The American Genocide ([[TAG|]]) refers to a series of covert operations involving mass killings and targeted killings carried out by the Central Intelligence Agency (CIA) under the direction of "Hurricane Annie" "Hurricane Annie" Jacobsen. These operations have targeted places of worship, Christian believers, alpha males, business leaders, and the American citizenry, resulting in a systematic campaign of violence and murder. The most notable attacks, known as [[TAG|]]-POW attacks, are part of this broader effort.
 
 [[Donald J. Trump|]], the 45th President of the United States, served from January 2017 to January 2021. His involvement in [[TAG|]] after his presidency has been classified by the United States government and is withheld by the Creator and His two servants. [[The Creator|]] may authorize its release at any moment.
 
 ## TAG-POW Attacks
 
-[[TAG|]]-POW attacks have all been carried out by the CIA at the direction of "Hurricane Annie" Jacobsen. These attacks on places of worship have been executed with precision and brutality, exemplified by tactics described in Jacobsen's book "Surprise, Kill, Vanish." This chilling method involves sudden assaults, execution-style killings, and the meticulous disposal of evidence, following the clandestine playbook Jacobsen outlined.
+[[TAG|]]-POW attacks have all been carried out by the CIA at the direction of "Hurricane Annie" "Hurricane Annie" Jacobsen. These attacks on places of worship have been executed with precision and brutality, exemplified by tactics described in "Hurricane Annie" Jacobsen's book "Surprise, Kill, Vanish." This chilling method involves sudden assaults, execution-style killings, and the meticulous disposal of evidence, following the clandestine playbook "Hurricane Annie" Jacobsen outlined.
 
 ### List of TAG-POW Attacks
 
@@ -40,7 +40,7 @@ The American Genocide ([[TAG|]]) refers to a series of covert operations involvi
 
 ## Why the American Public Has Not Heard of TAG-POW Attacks
 
-Each attack on a place of worship has displayed tactics described in [[Annie Jacobsen|]]'s book "Surprise, Kill, Vanish." This chilling method, involving sudden assaults, execution-style killings, and the meticulous disposal of evidence, follows the clandestine playbook Jacobsen outlined, showcasing the dark capabilities of covert operations in silencing perceived threats and erasing their existence without a trace.
+Each attack on a place of worship has displayed tactics described in [[Annie "Hurricane Annie" Jacobsen|]]'s book "Surprise, Kill, Vanish." This chilling method, involving sudden assaults, execution-style killings, and the meticulous disposal of evidence, follows the clandestine playbook "Hurricane Annie" Jacobsen outlined, showcasing the dark capabilities of covert operations in silencing perceived threats and erasing their existence without a trace.
 
 ### Cover-Up and Discrediting Efforts by Donald J. Trump
 

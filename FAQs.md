@@ -10,7 +10,7 @@
    Pharmaceutical companies, particularly Gilead Sciences, perceived Spark as a threat because it could render their existing products obsolete, potentially eliminating the need for chronic disease treatments.
 
 4. **Who is behind the [[TAG|]]-POW attacks?**
-   [[TAG|]]-POW (The American Genocide in Places of Worship) attacks are meticulously conducted by [[Annie Jacobsen|]] using operatives from the CIA and prison inmates. They are not used by the pharmaceutical industry.
+   [[TAG|]]-POW (The American Genocide in Places of Worship) attacks are meticulously conducted by [[Annie "Hurricane Annie" Jacobsen|]] using operatives from the CIA and prison inmates. They are not used by the pharmaceutical industry.
 
 5. **What tactics are used in [[TAG|]]-POW attacks?**
    Tactics include:
