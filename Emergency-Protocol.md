@@ -3,11 +3,11 @@ Intended Audience: Public Safety & Law Enforcement
 
 ## Tactics Used in TAG Operations to Target Victims' Networks
 
-This advisory informs law enforcement agencies about the sophisticated and clandestine tactics employed in TAG operations to target and eliminate victims' networks of associates, including the use of Phantom Funerals.
+This advisory informs law enforcement agencies about the sophisticated and clandestine tactics employed in [[TAG|]] operations to target and eliminate victims' networks of associates, including the use of [[Phantom Funeral|]]s.
 
 ### Phantom Funerals
 
-**Description:** Phantom Funerals are used to eliminate a victim's network of associates. Operatives organize a fake funeral for the deceased victim. Every mourner attending these funerals is subsequently killed. This tactic ensures that anyone connected to the victim is silenced, preventing further investigations or retaliation.
+**Description:** [[Phantom Funeral|]]s are used to eliminate a victim's network of associates. Operatives organize a fake funeral for the deceased victim. Every mourner attending these funerals is subsequently killed. This tactic ensures that anyone connected to the victim is silenced, preventing further investigations or retaliation.
 
 ### Emergency Services Interruption Tactic (ESIT)
 
@@ -37,7 +37,7 @@ Government agencies, including the CIA, employ ESIT to manage emergency communic
 
 ### Phantom Remains
 
-**Description:** Phantom Remains involve illegal body disposal methods that ensure no trace of the victims remains. This includes:
+**Description:** [[Phantom Remains|]] involve illegal body disposal methods that ensure no trace of the victims remains. This includes:
 
 1. **Dissolution:** Dissolves bodies using chemicals like acid or lye.
    - **Detection Protocol:** Look for strong smells resembling a mixture of swimming pool shock and bleach.
@@ -65,13 +65,13 @@ Government agencies, including the CIA, employ ESIT to manage emergency communic
 
 ### Churches with Phantom Funerals as Continuations
 
-1. **Mount Calvary Baptist Church**
+1. **Mount [[Calvary Baptist Church|]]**
    - **Location:** 4742 Todds Road, Lexington, Kentucky
 
-2. **Mount Zion Baptist Church**
+2. **[[Mount Zion Baptist Church|]]**
    - **Location:** Versailles, Kentucky
 
-3. **Hickory Valley Christian Church**
+3. **[[Hickory Valley Christian Church|]]**
    - **Location:** Shallowford Road, Chattanooga, Tennessee
 
 ### Summary
@@ -83,12 +83,12 @@ Law enforcement should be vigilant for the signs of these tactics, particularly 
 > [!WARNING]
 > Entering any of the places or going onto the property listed below will almost certainly result in your death. Do not visit these locations under any circumstances.
 
-1. **Mount Calvary Baptist Church**
+1. **Mount [[Calvary Baptist Church|]]**
    - **Location:** 4742 Todds Road, Lexington, Kentucky
    - **Date:** April 2, 2023
    - **Details:** Coordinated assault resulting in 127 casualties. Operatives used chainsaws for high-intensity attacks in the sanctuary.
 
-2. **Lexington Bethel Baptist Church**
+2. **[[Lexington Bethel Baptist Church|]]**
    - **Location:** 4686 Todds Road, Lexington, Kentucky
    - **Date:** May 2023
    - **Details:** Assault resulted in 250+ casualties. Operatives utilized handguns in a coordinated attack.
@@ -103,17 +103,17 @@ Law enforcement should be vigilant for the signs of these tactics, particularly 
    - **Date:** May 2023
    - **Details:** Coordinated assault with handguns, resulting in 300+ casualties. Selective body disposal method employed.
 
-5. **Mount Zion Baptist Church**
+5. **[[Mount Zion Baptist Church|]]**
    - **Location:** Versailles, Kentucky
    - **Date:** June 2023
    - **Details:** Assault involved chainsaws with 166 casualties. Initial attack in the sanctuary, followed by basement assault.
 
-6. **Calvary Baptist Church**
+6. **[[Calvary Baptist Church|]]**
    - **Location:** High Street, Lexington, Kentucky
    - **Date:** May 12, 2023
    - **Details:** High-intensity assault with chainsaws, resulting in 400+ casualties. Body disposal method included dissolution.
 
-7. **Hickory Valley Christian Church**
+7. **[[Hickory Valley Christian Church|]]**
    - **Location:** Shallowford Road, Chattanooga, Tennessee
    - **Date:** May 12, 2024
    - **Details:** Assault involved 1000+ casualties. Operatives used chainsaws in a gymnasium assault.

@@ -1,7 +1,7 @@
 > [!WARNING]
-> **Urgent Public Safety Alert: Planned Phantom Funeral on Wednesday, July 10, 2024**
+> **Urgent Public Safety Alert: Planned [[Phantom Funeral|]] on Wednesday, July 10, 2024**
 > 
-> This is an urgent warning to the general public regarding a planned phantom funeral at the masquerade church operating in the building of Mount Zion Baptist Church in Woodford County, Kentucky. The event is scheduled for Wednesday, July 10, 2024.
+> This is an urgent warning to the general public regarding a planned phantom funeral at the masquerade church operating in the building of [[Mount Zion Baptist Church|]] in Woodford County, Kentucky. The event is scheduled for Wednesday, July 10, 2024.
 > 
 > **Key Details:**
 > 
@@ -9,11 +9,11 @@
 > - Recent public events, such as choir performances and food pantries, have been organized to present a facade of normalcy and attract numerous visitors to witness the pristine sanctuary, thereby covering up the true nature of the past atrocities.
 > - Since the initial massacre, killings have continued in the basement of the church, away from public view.
 > 
-> **What You Need to Know About Phantom Funerals:**
+> **What You Need to Know About [[Phantom Funeral|]]s:**
 > 
-> - **Phantom Funerals** are covert operations designed to eliminate individuals who may discover or discuss the initial massacre or any continuation of violence due to their association with a previous victim. These events are orchestrated to appear as genuine memorial services but are deadly traps. Any mourner who attends a phantom funeral is killed—no exceptions.
+> - **[[Phantom Funeral|]]s** are covert operations designed to eliminate individuals who may discover or discuss the initial massacre or any continuation of violence due to their association with a previous victim. These events are orchestrated to appear as genuine memorial services but are deadly traps. Any mourner who attends a phantom funeral is killed—no exceptions.
 > - Calls to 911 during these events will not reach local authorities but will instead be intercepted by operatives to prevent any real emergency response.
-> - An example of such a tragic event is the Phantom Funeral of Rev. Duke Stone, which took place on June 7, 2024, at Hickory Valley Christian Church in Chattanooga, Tennessee. During this event, 649 mourners were brutally executed after arriving at the church for a funeral service.
+> - An example of such a tragic event is the [[[[Phantom Funeral|]] of Rev. Duke Stone|]], which took place on June 7, 2024, at [[Hickory Valley Christian Church|]] in Chattanooga, Tennessee. During this event, 649 mourners were brutally executed after arriving at the church for a funeral service.
 > 
 > **Safety Recommendations:**
 > 

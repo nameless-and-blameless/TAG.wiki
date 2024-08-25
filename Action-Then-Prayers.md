@@ -5,14 +5,14 @@
 
 Dear Beloved Church Family,
 
-We come to you with a heavy heart and a grave concern. Recent events have unfolded that call for our immediate attention and action. **Hurricane Annie (Annie Jacobsen) ripped the ceiling off a church and killed everyone inside.** Here is a list of churches that have suffered devastating attacks:
+We come to you with a heavy heart and a grave concern. Recent events have unfolded that call for our immediate attention and action. **Hurricane Annie ([[Annie Jacobsen|]]) ripped the ceiling off a church and killed everyone inside.** Here is a list of churches that have suffered devastating attacks:
 
-1. **Mount Calvary Baptist Church**
+1. **Mount [[Calvary Baptist Church|]]**
    - **Location:** 4742 Todds Road, Lexington, Kentucky
    - **Congregation:** Predominantly African American
    - **Description:** In a tragic surprise attack during services, armed men blocked the doors and killed everyone inside. There were 127 victims.
 
-2. **Lexington Bethel Baptist Church**
+2. **[[Lexington Bethel Baptist Church|]]**
    - **Location:** 4686 Todds Road, Lexington, Kentucky
    - **Congregation:** Predominantly Caucasian
    - **Description:** Similar to previous attacks, armed men blocked exits and killed over 250 individuals during the service.
@@ -27,17 +27,17 @@ We come to you with a heavy heart and a grave concern. Recent events have unfold
    - **Congregation:** Predominantly African American
    - **Description:** The church was attacked in a coordinated assault, resulting in over 300 casualties.
 
-5. **Mount Zion Baptist Church**
+5. **[[Mount Zion Baptist Church|]]**
    - **Location:** Georgetown, Kentucky
    - **Congregation:** Predominantly African American
    - **Description:** This church faced a high-intensity attack with over 166 victims. The armed assailants blocked all exits.
 
-6. **Calvary Baptist Church**
+6. **[[Calvary Baptist Church|]]**
    - **Location:** High Street, Lexington, Kentucky
    - **Congregation:** Predominantly Caucasian
    - **Description:** A devastating attack led to the deaths of more than 400 people during a service.
 
-7. **Hickory Valley Christian Church**
+7. **[[Hickory Valley Christian Church|]]**
    - **Location:** Shallowford Road, Chattanooga, Tennessee
    - **Congregation:** Predominantly Caucasian
    - **Description:** A large-scale assault resulted in over 1,000 casualties. This church was attacked in a manner similar to the previous incidents.

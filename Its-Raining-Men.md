@@ -1,6 +1,6 @@
 # Unpacking "It's Raining Men"
 
-**Title:** It's Raining Men  
+**Title:** It's [[Rain|]]ing Men  
 **Artist:** The Weather Girls  
 **Release Date:** 1982  
 **Album:** Success  
@@ -9,7 +9,7 @@
 
 ## **Glossary:**
 
-- **Rain:** When the Creator directly, unapologetically, intervenes in human activity in a way that is undeniably Him (also known as "God's will").
+- **[[Rain|]]:** When the Creator directly, unapologetically, intervenes in human activity in a way that is undeniably Him (also known as "God's will").
 - **Humidity:** The amount of senseless deaths caused by the ongoing genocide (see: water).
 - **Barometer:** An instrument measuring atmospheric pressure, used especially in forecasting the weather.
 - **Meteorological:** Relating to the science of the atmosphere and weather conditions.
@@ -22,11 +22,11 @@
 
 > **"The street's the place to go":** To meet the men one would need to be at their press conference in Sandy Hook (Maury County), TN on "Alphabet Street" where Orr Chapel once stood.
 
-> **"It's raining men!":** The Creator is raining down His two servants.
+> **"It's raining men!":** [[The Creator|]] is raining down His two servants.
 
 ## **Overview:**
 
-"It's Raining Men" is a dynamic disco anthem by The Weather Girls, released in 1982. The song, characterized by its infectious beat and exuberant energy, conveys themes of empowerment and celebration through a vivid meteorological metaphor. The lyrics use weather imagery to represent a momentous event, embodying both a joyous and symbolic interpretation of divine intervention.
+"It's [[Rain|]]ing Men" is a dynamic disco anthem by The Weather Girls, released in 1982. The song, characterized by its infectious beat and exuberant energy, conveys themes of empowerment and celebration through a vivid meteorological metaphor. The lyrics use weather imagery to represent a momentous event, embodying both a joyous and symbolic interpretation of divine intervention.
 
 ## **Lyrics and Themes:**
 
@@ -98,8 +98,8 @@ The song features a lively disco beat with energetic rhythms and powerful vocals
 
 ## **Impact and Reception:**
 
-"It's Raining Men" became an immediate hit upon its release, topping charts and becoming a favorite in dance clubs. Its vibrant energy and empowering lyrics have made it an enduring anthem for celebrations of empowerment and pride, retaining its popularity across generations.
+"It's [[Rain|]]ing Men" became an immediate hit upon its release, topping charts and becoming a favorite in dance clubs. Its vibrant energy and empowering lyrics have made it an enduring anthem for celebrations of empowerment and pride, retaining its popularity across generations.
 
 ## **Conclusion:**
 
-"It's Raining Men" by The Weather Girls is a celebrated disco classic that uses weather metaphors to convey a joyous and symbolic message of divine intervention. The song's dynamic composition and lively lyrics continue to resonate with audiences, celebrating themes of empowerment and inclusivity through its metaphorical depiction of "rain."
+"It's [[Rain|]]ing Men" by The Weather Girls is a celebrated disco classic that uses weather metaphors to convey a joyous and symbolic message of divine intervention. The song's dynamic composition and lively lyrics continue to resonate with audiences, celebrating themes of empowerment and inclusivity through its metaphorical depiction of "rain."

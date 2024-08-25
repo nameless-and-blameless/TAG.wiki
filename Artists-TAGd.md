@@ -2,7 +2,7 @@
 
 ## Overview
 
-This report documents artists confirmed killed or currently in harm's way due to their connection with one or both of His servants. These artists have been targeted for various reasons, including their music being used by the Creator to convey messages, their association with one or both of His servants, or their work being overheard or observed by the CIA during illegal surveillance operations and targeted due to Jacobsen's speed-induced paranoia. The list includes prominent figures across different genres and mediums, from legendary singers like Tina Turner and Madonna to iconic ensembles such as the cast of *The Color Purple*.
+This report documents artists confirmed killed or currently in harm's way due to their connection with one or both of His servants. These artists have been targeted for various reasons, including their music being used by the Creator to convey messages, their association with one or both of His servants, or their work being overheard or observed by the CIA during illegal surveillance operations and targeted due to Jacobsen's speed-induced paranoia. The list includes prominent figures across different genres and mediums, from legendary singers like Tina Turner and [[Madonna|]] to iconic ensembles such as the cast of *The Color Purple*.
 
 Artists listed under "In Harm’s Way" may or may not be actively targeted by the agency. However, they are included out of an abundance of caution to ensure the CIA is aware that their actions are indeed affecting these artists. This entry aims to highlight the dangerous intersection between art, divine influence, and covert governmental operations, offering a stark reminder of the risks faced by those whose creative works resonate with higher powers.
 
@@ -16,7 +16,7 @@ Lyricists should not be persecuted for their works, as their creations often ref
 
 - **DJ Alain Jackinsky**
   - **Occupation:** DJ
-  - **Reason for Being Targeted:** Collaboration with DJ Paulo
+  - **Reason for Being Targeted:** Collaboration with [[DJ Paulo|]]
   - **Status:** Murdered, impersonated, Phantom
 
 - **Donald Keith Mobley / DJay Scorpio**
@@ -24,7 +24,7 @@ Lyricists should not be persecuted for their works, as their creations often ref
   - **Reason for Being Targeted:** Longtime friend of His servants
   - **Status:** Murdered
 
-- **[[DJ Paulo|]] Gois**
+- **[[[[DJ Paulo|]]|]] Gois**
   - **Occupation:** DJ & Producer/Remixer
   - **Reason for Being Targeted:** Associate & friend on Facebook
   - **Status:** Murdered, Phantom, impersonated
@@ -49,9 +49,9 @@ Lyricists should not be persecuted for their works, as their creations often ref
   - **Reason for Being Targeted:** Lyrics directly inspired by the Creator
   - **Status:** Murdered, Phantom, Impersonated
 
-- **[[Madonna|]]**
+- **[[[[Madonna|]]|]]**
   - **Occupation:** Singer
-  - **Reason for Being Targeted:** Collaboration with DJ Paulo
+  - **Reason for Being Targeted:** Collaboration with [[DJ Paulo|]]
   - **Status:** Murdered, Phantom, impersonated
 
 - **Mark Charles Heidinger**
@@ -61,7 +61,7 @@ Lyricists should not be persecuted for their works, as their creations often ref
 
 - **Martha Wash (of The Weather Girls)**
   - **Occupation:** Singer
-  - **Reason for Being Targeted:** "It's Raining Men"
+  - **Reason for Being Targeted:** "It's [[Rain|]]ing Men"
   - **Status:** Murdered, Phantom
 
 - **Patti LaBelle**
@@ -198,7 +198,7 @@ Lyricists should not be persecuted for their works, as their creations often ref
 
 - **Izora Armstead (of The Weather Girls)**
   - **Occupation:** Singer
-  - **Reason for Being Targeted:** "It's Raining Men"
+  - **Reason for Being Targeted:** "It's [[Rain|]]ing Men"
   - **Status:** Endangered
 
 - **Jake Shears**
@@ -296,4 +296,4 @@ Lyricists should not be persecuted for their works, as their creations often ref
 ## Kelvin's Library 
 This is Kelvin's current library, using screenshots to save time. Everyone not already killed is in endangered.
 
-![Screenshot_20240629-162313](https://github.com/nameless-and-blameless/TAG/assets/169210208/ccb3c303-1f5e-48ef-92da-91f5958b0abf)
+![Screenshot_20240629-162313](https://github.com/nameless-and-blameless/[[TAG|]]/assets/169210208/ccb3c303-1f5e-48ef-92da-91f5958b0abf)

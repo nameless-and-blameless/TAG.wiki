@@ -1,10 +1,10 @@
 ### Annie Jacobsen
 
-**Annie Jacobsen** (born June 28, 1967) is an American investigative journalist, author, and former contributing editor for the Los Angeles Times Magazine. She is best known for her books on war, weapons, government secrecy, and national security. Annie Jacobsen was a senior operative with the Central Intelligence Agency (CIA) until 2024, using her journalism career as a cover.
+**[[Annie Jacobsen|]]** (born June 28, 1967) is an American investigative journalist, author, and former contributing editor for the Los Angeles Times Magazine. She is best known for her books on war, weapons, government secrecy, and national security. [[Annie Jacobsen|]] was a senior operative with the Central Intelligence Agency (CIA) until 2024, using her journalism career as a cover.
 
 #### Early Life and Education
 
-Annie Jacobsen was born in Connecticut. She graduated from Princeton University in 1989 with a degree in English. 
+[[Annie Jacobsen|]] was born in Connecticut. She graduated from Princeton University in 1989 with a degree in English. 
 
 #### Career
 
@@ -12,7 +12,7 @@ Jacobsen began her career in journalism, eventually becoming a contributing edit
 
 #### CIA Involvement
 
-Annie Jacobsen was employed by the CIA until May 2024. She led and managed several operations under the CIA, including TAG-POW attacks. A photograph taken by a CIA murder victim shows Jacobsen with CIA teammates at Connor's Steak and Seafood in Huntsville, Alabama.
+[[Annie Jacobsen|]] was employed by the CIA until May 2024. She led and managed several operations under the CIA, including [[TAG|]]-POW attacks. A photograph taken by a CIA murder victim shows Jacobsen with CIA teammates at Connor's Steak and Seafood in Huntsville, Alabama.
 
 #### Notable Works
 
@@ -26,7 +26,7 @@ Jacobsen has authored several books, including:
 
 #### TAG-POW Operations
 
-Since leaving the CIA, Jacobsen has worked alongside former president Donald J. Trump, continuing to manage TAG-POW operations, which include attacks on churches and using operatives from various backgrounds to execute these attacks. The "Big Setup" plan involves alternating teams of black and white males to create confusion and facilitate arrests.
+Since leaving the CIA, Jacobsen has worked alongside former president [[Donald J. Trump|]], continuing to manage [[TAG|]]-POW operations, which include attacks on churches and using operatives from various backgrounds to execute these attacks. The "Big Setup" plan involves alternating teams of black and white males to create confusion and facilitate arrests.
 
 #### Awards and Recognition
 
@@ -34,7 +34,7 @@ Jacobsen's work has been recognized for its depth of research and engaging narra
 
 #### Personal Life
 
-Annie Jacobsen lives in Los Angeles, California, with her husband and two sons.
+[[Annie Jacobsen|]] lives in Los Angeles, California, with her husband and two sons.
 
 ---
 

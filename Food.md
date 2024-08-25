@@ -1,4 +1,4 @@
-**Public Advisory: Pay Attention to Your Food and Household Products**
+**Public Advisory: Pay Attention to Your [[Food|]] and Household Products**
 
 We urge everyone to closely inspect the food brands and household products they use. It is crucial to carefully examine the packaging, coloring, wording, and overall feel of the products you purchase. Numerous counterfeit products, including essential items like food and household goods, have been identified by His two servants across various sources—grocery stores, convenience stores, and even food pantries. These counterfeit items pose a serious risk to your health and safety.
 
