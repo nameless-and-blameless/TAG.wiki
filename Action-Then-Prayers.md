@@ -7,7 +7,7 @@ Dear Beloved Church Family,
 
 We come to you with a heavy heart and a grave concern. Recent events have unfolded that call for our immediate attention and action. **Hurricane Annie ([[Annie "Hurricane Annie" Jacobsen|]]) ripped the ceiling off a church and killed everyone inside.** Here is a list of churches that have suffered devastating attacks:
 
-1. **Mount [[Calvary Baptist Church|]]**
+1. **[[Mount Calvary Baptist Church|]]**
    - **Location:** 4742 Todds Road, Lexington, Kentucky
    - **Congregation:** Predominantly African American
    - **Description:** In a tragic surprise attack during services, armed men blocked the doors and killed everyone inside. There were 127 victims.
@@ -17,12 +17,12 @@ We come to you with a heavy heart and a grave concern. Recent events have unfold
    - **Congregation:** Predominantly Caucasian
    - **Description:** Similar to previous attacks, armed men blocked exits and killed over 250 individuals during the service.
 
-3. **House of God (Georgetown Street)**
+3. **[[House of God (Georgetown Street)|]]**
    - **Location:** Georgetown Street, Lexington, Kentucky
    - **Congregation:** Predominantly African American
    - **Description:** This church was also targeted during services. Over 300 lives were lost in a brutal assault.
 
-4. **House of God (Broadway)**
+4. **[[House of God (Broadway)|]]**
    - **Location:** Broadway, Lexington, Kentucky
    - **Congregation:** Predominantly African American
    - **Description:** The church was attacked in a coordinated assault, resulting in over 300 casualties.
@@ -82,4 +82,4 @@ We implore you to forward this message to your friends, family, and fellow churc
 
 In Christ's Love and Protection,
 
-[Your Church’s Name]
+[Insert Your Church’s Name]
