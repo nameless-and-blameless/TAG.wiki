@@ -1,6 +1,6 @@
 **Preventing Attacks on Places of Worship: Immediate Action Items**
 
-Given the ongoing cover-up of the [[Mount [[Calvary Baptist Church|]]|]] massacre and the ongoing threat of what We’ve termed The American Genocide, here are immediate actions to protect your place of worship:
+Given the ongoing cover-up of the Mount [[Calvary Baptist Church|]] massacre and the ongoing threat of what We’ve termed The American Genocide, here are immediate actions to protect your place of worship:
 
 1. **Stream Your Services:**
    - Use a cellphone to live stream services.

@@ -56,6 +56,6 @@ Despite efforts to conceal the truth, details of the massacre eventually emerged
 
 ## References
 ### See Also
-* [[[[Phantom Funeral|]]|]]
+* [[Phantom Funeral|]]
 ### Listen Also
-* [[Miss Lady DJ by RuPaul|_Miss-Lady-DJ]]
+* Miss Lady DJ by RuPaul

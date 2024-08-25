@@ -17,7 +17,7 @@ Jacobsen decided to target the church based on the fact that the neighboring chu
 The CIA sent their traveling gospel choir to the church to perform surveillance of a Sunday morning congregation to obtain an estimate on attendance, try to identify any security personnel or individuals who could be difficult to handle, and observe the worship service to help plan the best time to attack and the manpower needed to overwhelm and take control of the congregation in the surprise phase of the assault.
 
 ### Operatives
-[[Annie Jacobsen|]] tasked Dennis Taylor with recruiting a new team of approximately 50 black males from around metro-Atlanta, specifically [[Clayton County|]]. According to the Creator, Jacobsen, Taylor, and their team utilized the [[[[Hypnos Infiltration Tactic|]]|]] to ensure each recruit would be able to complete the mission. 
+[[Annie Jacobsen|]] tasked Dennis Taylor with recruiting a new team of approximately 50 black males from around metro-Atlanta, specifically [[Clayton County|]]. According to the Creator, Jacobsen, Taylor, and their team utilized the [[Hypnos Infiltration Tactic|]] to ensure each recruit would be able to complete the mission. 
 
 ## Execution 
 On Saturday the operatives were transported to Lexington on a CIA-owned charter bus and provided lodging at a local hotel. On the day of the attack, the operatives departed the hotel around 11:30 am, while en-route to the church they were provided no background on the target, just that everyone had to die. Firearms and ammunition were distributed to each of the operatives while gathered outside the church. 
@@ -27,14 +27,14 @@ Taylor established and stayed in constant communication with Jacobsen throughout
 ### Surprise
 As the morning services continued, the peace was shattered. Shortly after noon, armed individuals descended upon the church, blocking every entrance and exit, leaving the unsuspecting congregation trapped inside. Panic ensued as worshippers realized they were in a dire situation.
 
-Desperate cries for help echoed through the church. Congregants dialed 911, seeking help. None arrived due to the [[FBI & CIA's [[Emergency Services Interruption Tactic|]]|[[Emergency Services Interruption Tactic|]]]]. 
+Desperate cries for help echoed through the church. Congregants dialed 911, seeking help. None arrived due to the FBI & CIA's [[Emergency Services Interruption Tactic|]]. 
 
 ### Kill
 Inside the sanctuary, chaos reigned. Congregants were accosted, beaten, and forced to disrobe. The firing squad executed them in groups using shots directly to the head, with the barrel pressed to the temple. 
 
 ### Vanish
 #### Body Disposal 
-The bodies were partially dismembered and the torsos chemically cremated in the baptismal. (See [[Selective Disposal Technique|[[Phantom Remains|]]]].)
+The bodies were partially dismembered and the torsos chemically cremated in the baptismal. (See Selective Disposal Technique.)
 
 #### Vehicles 
 The vehicles belonging to the congregants were driven away by operatives or loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims. Almost every vehicle was driven back to Riverdale, Georgia. 

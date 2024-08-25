@@ -95,7 +95,7 @@ Many in the congregation attempted to call 911 from their mobile phones and thei
 
 Several of the CIA's personnel also attempted to call 911 when they realized they were launching an attack on a congregation during their worship services. 
 
-Jacobsen had directed that the utilization of the [[[[Emergency Services Interruption Tactic|]]|]] begin about ten minutes prior to the bus carrying the operatives arrived at the church.
+Jacobsen had directed that the utilization of the [[Emergency Services Interruption Tactic|]] begin about ten minutes prior to the bus carrying the operatives arrived at the church.
 
 Inside, the normally peaceful sanctuary became chaotic and terrifying for the congregation almost immediately as the CIA’s personnel acted as instructed.  They raped, pillaged and otherwise terrorized the congregation. Parents did everything to shield their children from the things going on around them. 
 

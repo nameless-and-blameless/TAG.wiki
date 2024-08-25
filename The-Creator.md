@@ -30,4 +30,4 @@
 
 ### Reference 
 #### See Also
-* [[[[[[The Creator|]] and The Arts|]]|]]
+* [[[[The Creator|]] and The Arts|]]

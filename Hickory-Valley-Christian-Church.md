@@ -31,7 +31,7 @@ Upon receiving Kelvin's warning, Pastor Jack Dyer consulted with Pastor Duke Sto
 ## Planning the Attack
 
 ### Selection of Operatives
-Pursuant to [[[[Donald J. Trump|]]'s|Donald-J.-Trump]], [[Annie Jacobsen|]] utilized 100 inmates from the Georgia Department of Corrections for the mission. The inmates, primarily African-American or Latino, were chosen for their lack of external communication, atheist or militant atheist beliefs, and willingness to commit violent acts. They were promised sentence reductions or vacated sentences in exchange for their participation in a "matter of national security." To conceal their true mission, other inmates were told they were being transferred for court appearances.
+Pursuant to [[Donald J. Trump|]]'s, [[Annie Jacobsen|]] utilized 100 inmates from the Georgia Department of Corrections for the mission. The inmates, primarily African-American or Latino, were chosen for their lack of external communication, atheist or militant atheist beliefs, and willingness to commit violent acts. They were promised sentence reductions or vacated sentences in exchange for their participation in a "matter of national security." To conceal their true mission, other inmates were told they were being transferred for court appearances.
 
 The use of inmates was orchestrated by [[Donald J. Trump|]], who took the lead in planning church attacks following the incident at [[Lexington Bethel Baptist Church|]].
 
@@ -49,18 +49,18 @@ On the morning of May 12, 2024, the inmates were transported to [[Hickory Valley
 The congregation was midway through their Sunday service when the operatives stormed the sanctuary. Armed men blocked all exits and windows, trapping the congregants inside. Attempts to flee were met with gunfire. Smaller teams searched the church building and the adjacent school, where they found a teacher who was preparing for classes and not a church member. She was forced back to the sanctuary.
 
 ### The Killings
-Chaos ensued as congregants realized the imminent danger. Some called 911, unaware they were speaking with CIA operatives due to the [[[[Emergency Services Interruption Tactic|]]|]]. As panic spread, the operatives handed chainsaws to the inmates, ordering them to behead everyone. To minimize damage to the sanctuary and prevent raising alarm by visitors, victims were taken in pairs from the sanctuary to the gym in the church's school. This method was a lesson learned from the [[Mount [[Calvary Baptist Church|]]|]] attack, where visible damage to the sanctuary had alarmed the clergy and staff of [[[[Lexington Bethel Baptist Church|]]|]]. Mothers watched in horror as their children were taken away and murdered. The operatives ensured no one escaped, killing anyone who attempted to flee.
+Chaos ensued as congregants realized the imminent danger. Some called 911, unaware they were speaking with CIA operatives due to the [[Emergency Services Interruption Tactic|]]. Mothers watched in horror as their children were taken away and murdered. The operatives ensured no one escaped, killing anyone who attempted to flee.
 
 ## Aftermath and Cover-Up
 
 ### Disposal of Bodies
-The bodies were disposed of using a chemical solution added to the church's baptismal, capable of dissolving human remains. This method ensured no physical evidence remained. (See [[[[Phantom Remains|]]|]])
+The bodies were disposed of using a chemical solution added to the church's baptismal, capable of dissolving human remains. This method ensured no physical evidence remained. (See [[Phantom Remains|]])
 
 ### Handling of Vehicles and Identities
-The vehicles of the congregants were loaded onto car haulers, their VINs changed, and then sold or redistributed, erasing traces of the victims. The CIA employed a scheme to make the victims appear "alive" after their deaths, further obscuring the truth. (See [[[[Phantom Vehicles|]]|]])
+The vehicles of the congregants were loaded onto car haulers, their VINs changed, and then sold or redistributed, erasing traces of the victims. The CIA employed a scheme to make the victims appear "alive" after their deaths, further obscuring the truth. (See [[Phantom Vehicles|]])
 
 ### Phantom Identity Scheme
-The CIA utilizes the [[Phantom Identity Scheme|]] to obscure the disappearances of murder victims, making it seem as if they are still alive while enabling the agency to deplete their assets and identify their associate network. The CIA developed this scheme at the onset of [[TAG|]] to hide its death toll. At the agency's discretion, they can erase the victim's existence, typically after the victim is named the decedent at a [[[[Phantom Funeral|]]|]], which is used to eliminate the associates of the victim and keep the operation secret—any mourner who attends is killed.
+The CIA utilizes the [[Phantom Identity Scheme|]] to obscure the disappearances of murder victims, making it seem as if they are still alive while enabling the agency to deplete their assets and identify their associate network. The CIA developed this scheme at the onset of [[TAG|]] to hide its death toll. At the agency's discretion, they can erase the victim's existence, typically after the victim is named the decedent at a [[Phantom Funeral|]], which is used to eliminate the associates of the victim and keep the operation secret—any mourner who attends is killed.
 
 ### Fate of the Inmates
 Upon returning to [[Clayton County|]] Detention Center, the inmates were executed with poisonous gas while locked down (confined to their cells) in housing unit 8600. The promise of sentence reductions was a ruse to ensure their compliance and silence.

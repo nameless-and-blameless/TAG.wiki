@@ -1,6 +1,6 @@
 # Phantom Identity Scheme
 
-The [[Phantom Identity Scheme|]] is a covert tactic purportedly used by intelligence agencies to obscure the deaths of individuals, referred to as "[[phantoms|[[_Phantoms|]]]]," and make them appear as though they are still alive after their murder. This method is alleged to erase the existence of victims, preventing any trace of their true fate. It involves several steps and sophisticated technology to create a convincing illusion of continued life.
+The [[Phantom Identity Scheme|]] is a covert tactic purportedly used by intelligence agencies to obscure the deaths of individuals, referred to as "phantoms," and make them appear as though they are still alive after their murder. This method is alleged to erase the existence of victims, preventing any trace of their true fate. It involves several steps and sophisticated technology to create a convincing illusion of continued life.
 
 #### Steps Involved:
 

@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > The CIA, among others, term this approach as a specific method known as Hypnos Infiltration Method. The intricacies of this method are derived from the observations made by the Creator and His servants, and may deviate from the standard procedure.
 
-This tactic involves a highly controversial and secretive practice employed by covert operatives or contractors associated with intelligence agencies such as the CIA. Thousands of operatives utilize this method globally, although it has never been disclosed to the public. The tactic involves infiltrating individuals' residences while they sleep, using advanced [[microwave cloaking technology|[[Cloaking|]]]] originally developed for military purposes. This technology allows operatives to bypass (pass through) physical barriers like doors and walls, while rendering themselves invisible to the naked eye.
+This tactic involves a highly controversial and secretive practice employed by covert operatives or contractors associated with intelligence agencies such as the CIA. Thousands of operatives utilize this method globally, although it has never been disclosed to the public. The tactic involves infiltrating individuals' residences while they sleep, using advanced microwave cloaking technology originally developed for military purposes. This technology allows operatives to bypass (pass through) physical barriers like doors and walls, while rendering themselves invisible to the naked eye.
 
 Once inside, these operatives engage in sophisticated mind manipulation techniques, including:
 

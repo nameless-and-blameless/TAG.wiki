@@ -10,7 +10,7 @@
 ## Targeting
 [[Annie Jacobsen|]] spent several weeks gathering intelligence by interrogating members of Mount [[Calvary Baptist Church|]] prior to its attack. While they were sleeping, Jacobsen or other members of her team asked which churches they had worshipped at and which churches had congregations that visited Mount Calvary for worship services. [[Mount Zion Baptist Church|]]'s name was reported the most.
 
-Jacobsen gathered her intelligence using the [[[[Hypnos Infiltration Tactic|]]|]].
+Jacobsen gathered her intelligence using the [[Hypnos Infiltration Tactic|]].
 
 After the massacre at Mount [[Calvary Baptist Church|]], [[Annie Jacobsen|]] targeted [[Mount Zion Baptist Church|]] out of a paranoid fear that the massacre would be detected and the CIA's clandestine operation would be discovered. She based this fear on assumptions about the relationship between the two congregations and possible friendships among their members.
 
@@ -20,14 +20,14 @@ The CIA sent their traveling gospel choir to [[Mount Zion Baptist Church|]] to p
 To confirm the observations of their traveling choir, the CIA, at Jacobsen's direction, sent at least two sets of visitors to Sunday morning worship sessions at Mount Zion on two separate occasions.
 
 ## Operatives
-[[Annie Jacobsen|]] assembled a new team comprising approximately 60 white males from across the southeastern United States. According to the Creator, Jacobsen and her team employed the [[[[Hypnos Infiltration Tactic|]]|]] to validate or enhance the newly recruited men's proficiency in executing the attack operation.
+[[Annie Jacobsen|]] assembled a new team comprising approximately 60 white males from across the southeastern United States. According to the Creator, Jacobsen and her team employed the [[Hypnos Infiltration Tactic|]] to validate or enhance the newly recruited men's proficiency in executing the attack operation.
 
 ## Execution 
 The operatives arranged their own transportation, many carpooling as instructed, and began arriving in the Lexington metro area on the night before the attack. On the morning of the attack, beginning around 11 am, the operatives met at a shopping center a short distance away from the church and boarded a CIA-owned charter bus. The bus departed the shopping center en route to the church around noon, with Jacobsen on board. Several shotguns, along with two chainsaws, were distributed to select operatives while in transit; others were provided with materials to perform their assigned roles.
 
 Jacobsen had an operative attend the morning worship session to provide her with information about the congregation and the service proceedings. Jacobsen and her operative inside were in constant communication using text messaging.
 
-The [[[[Emergency Services Interruption Tactic|]]|]] tactic was initiated just before the bus arrived on the church's property at Jacobsen's direction.
+The [[Emergency Services Interruption Tactic|]] tactic was initiated just before the bus arrived on the church's property at Jacobsen's direction.
 
 ### Surprise
 The congregation was already midway through their Sunday morning worship session when Jacobsen and the operatives burst into the sanctuary. Armed men immediately took positions at all exits and windows, blocking every possible escape route. Some of the congregants who attempted to flee were shot by the operatives. Meanwhile, a small team of operatives conducted searches of the rest of the church building.
@@ -47,10 +47,10 @@ Following the massacre, the bodies of the victims were disposed of using the chu
 The vehicles belonging to the congregants were driven away by operatives or loaded onto car haulers, their VINs changed, and then sold or given away, further erasing any trace of the victims.
 
 #### Life After Death 
-Each victim's death is further obscured by a CIA-devised scheme called "[[[[Hotels|]]|]]." The scheme effectively makes victims appear "alive" after their murder.
+Each victim's death is further obscured by a CIA-devised scheme called "[[Hotels|]]." The scheme effectively makes victims appear "alive" after their murder.
 
 ## Continuations 
-On June 26, 2024 a [[mass-decedent phantom funeral|_MSPFMZ20240626]] was held at the church resulting in the death of 651 mourners. The funeral arrangements were provided for numerous decedents from the initial massacre and its cover-up activities. The phantom funeral was held only after the complete renovation of the sanctuary and a concert event was held at the church by the CIA. The renovations and concert were performed pursuant to Trump's directives to discredit Our reporting.
+On June 26, 2024 a mass-decedent phantom funeral was held at the church resulting in the death of 651 mourners. The funeral arrangements were provided for numerous decedents from the initial massacre and its cover-up activities. The phantom funeral was held only after the complete renovation of the sanctuary and a concert event was held at the church by the CIA. The renovations and concert were performed pursuant to Trump's directives to discredit Our reporting.
 
 ***
 > [!WARNING]

@@ -76,12 +76,12 @@ Law enforcement agencies are advised to be vigilant of the following:
 
 ### Incident Locations
 
-Below is a list of churches where [[[[TAG|]]-POW|[[TAG|]]POW]] attacks have occurred and have since been used for [[[[Phantom Funeral|]]s|[[Phantom Funeral|]]]]:
+Below is a list of churches where [[TAG|]]-POW:
 
-- **[[[[Hickory Valley Christian Church|]]|]], Chattanooga, Tennessee**
-- **[[[[Lexington Bethel Baptist Church|]]|]], Lexington, Kentucky**
-- **[[Mount [[Calvary Baptist Church|]]|]], Lexington, Kentucky**
-- **[[[[Mount Zion Baptist Church|]]|]], Georgetown, Kentucky**
+- **[[Hickory Valley Christian Church|]], Chattanooga, Tennessee**
+- **[[Lexington Bethel Baptist Church|]], Lexington, Kentucky**
+- **Mount [[Calvary Baptist Church|]], Lexington, Kentucky**
+- **[[Mount Zion Baptist Church|]], Georgetown, Kentucky**
 
 ---
 

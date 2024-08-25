@@ -37,4 +37,4 @@ For those seeking to stop using alcohol and switch to alcohol-free products, the
 
 By following these guidelines, individuals can reduce their alcohol consumption and improve their health and well-being.
 
-[[The Creator|]] and His two servants classify alcohol on the [[[[Dope Hope Nope|]]|]] scale as: NOPE 
+[[The Creator|]] and His two servants classify alcohol on the [[Dope Hope Nope|]] scale as: NOPE 

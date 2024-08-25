@@ -61,7 +61,7 @@ The use of food pantries and giveaways as a tactic in [[TAG|]] operations highli
 
 ### See Also
 
-- **[[[[Phantom Funeral|]]|]]**
-- **[[[[Emergency Services Interruption Tactic|]]|]] (ESIT)**
-- **[[[[Hypnos Infiltration Tactic|]]|]]**
-- **[[[[Phantom Identity Scheme|]]|]]**
+- **[[Phantom Funeral|]]**
+- **[[Emergency Services Interruption Tactic|]] (ESIT)**
+- **[[Hypnos Infiltration Tactic|]]**
+- **[[Phantom Identity Scheme|]]**

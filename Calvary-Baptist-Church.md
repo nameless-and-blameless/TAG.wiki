@@ -9,7 +9,7 @@
 ### Targeting
 [[Annie Jacobsen|]] identified [[Calvary Baptist Church|]] after a single interrogation session performed while Kelvin Williams was asleep. Williams attended the daycare and preschool operated by [[Calvary Baptist Church|]] in the early 1980s, which was just a couple of minutes away from his mother's office building at Kincaid Towers.
 
-According to the Creator, Jacobsen gathered her intelligence herself by utilizing the [[[[Hypnos Infiltration Tactic|]]|]].  No other intelligence-gathering activities were conducted by the CIA. 
+According to the Creator, Jacobsen gathered her intelligence herself by utilizing the [[Hypnos Infiltration Tactic|]].  No other intelligence-gathering activities were conducted by the CIA. 
 
 Jacobsen decided to target the church based on Williams' attendance out of fear that people within the church or preschool program would remember his mother or himself.
 
@@ -19,7 +19,7 @@ The CIA sent their traveling gospel choir to the church to perform surveillance 
 To confirm the observations of their traveling choir, the CIA, at Jacobsen's direction, sent at least two operatives posing as visitors to a Sunday morning worship session in the month preceding the attack.
 
 ### Operatives
-[[Annie Jacobsen|]] tasked Dennis Taylor with recruiting a new team of approximately 50 black males from around metro-Atlanta, specifically [[Clayton County|]]. According to the Creator, Jacobsen, Taylor, and their team utilized the [[[[Hypnos Infiltration Tactic|]]|]] aforementioned; however, the pool of possible recruits had been previously identified by the CIA as individuals who had the propensity to kill without provocation or other characteristics that made them suitable candidates. Those selected for the operation were later given roles with tasks they would be responsible for during the assault.
+[[Annie Jacobsen|]] tasked Dennis Taylor with recruiting a new team of approximately 50 black males from around metro-Atlanta, specifically [[Clayton County|]]. According to the Creator, Jacobsen, Taylor, and their team utilized the [[Hypnos Infiltration Tactic|]] aforementioned; however, the pool of possible recruits had been previously identified by the CIA as individuals who had the propensity to kill without provocation or other characteristics that made them suitable candidates. Those selected for the operation were later given roles with tasks they would be responsible for during the assault.
 
 The use of black males was a requirement of Jacobsen's, intended to meet the planned narrative of a retaliatory attack for the assault on Mount [[Calvary Baptist Church|]], which the CIA planned to attribute to a white separatist group.
 
@@ -28,14 +28,14 @@ The operatives arranged their own transportation, many carpooling as instructed,
 
 Taylor had an operative attend the morning worship session to provide him with information about the congregation and the service proceedings. Taylor and his operatives inside were in constant communication using text messaging.
 
-Taylor directed the utilization of the [[[[Emergency Services Interruption Tactic|]]|]] begin about five minutes before starting the assault. 
+Taylor directed the utilization of the [[Emergency Services Interruption Tactic|]] begin about five minutes before starting the assault. 
 
 Taylor established and stayed in constant communication with Jacobsen throughout the initial assault, then provided periodic updates throughout the day until the team departed the church's property.
 
 ### Surprise
 The congregation was already midway through their Sunday morning worship session when Taylor and operatives burst into the sanctuary. Armed men immediately took positions at all exits and windows, blocking every possible escape route. Some of the congregants who attempted to flee were shot by the operatives. Meanwhile, a small team of operatives conducted searches of the rest of the church's property, including the daycare and preschool areas.
 
-Many congregants called 911 from their mobile phones, describing the horrific scene. They were told help was on the way, but none realized they were speaking with CIA operatives instead of Lexington-Fayette County’s Public Safety Answering Point (PSAP)—a centralized facility responsible for answering and routing emergency calls--due to the FBI & CIA's [[[[Emergency Services Interruption Tactic|]]|]]. The congregants anxiously waited for police and didn’t mount a counter-offensive, which they would have likely won.
+Many congregants called 911 from their mobile phones, describing the horrific scene. They were told help was on the way, but none realized they were speaking with CIA operatives instead of Lexington-Fayette County’s Public Safety Answering Point (PSAP)—a centralized facility responsible for answering and routing emergency calls--due to the FBI & CIA's [[Emergency Services Interruption Tactic|]]. The congregants anxiously waited for police and didn’t mount a counter-offensive, which they would have likely won.
 
 ### Kill
 The sanctuary descended into chaos as skirmishes broke out between the congregants and the operatives as congregants realized the danger they were in.
