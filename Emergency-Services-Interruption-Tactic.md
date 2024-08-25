@@ -1,7 +1,7 @@
 # Emergency Services Interruption Tactic (ESIT)
 ## Overview
 
-Government agencies, including the CIA, employ a multifaceted approach known as the [[Emergency Services Interruption Tactic|]] (ESIT) to manage emergency communications during sensitive operations. This involves intercepting and redirecting calls to emergency numbers like 911, ensuring operational secrecy and control over local emergency responses.
+Government agencies, including the CIA, employ a multifaceted approach known as the Emergency Services Interruption Tactic (ESIT) to manage emergency communications during sensitive operations. This involves intercepting and redirecting calls to emergency numbers like 911, ensuring operational secrecy and control over local emergency responses.
 
 ## Components
 

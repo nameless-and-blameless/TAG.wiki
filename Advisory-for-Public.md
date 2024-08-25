@@ -2,7 +2,7 @@
 
 ## Chattanooga Food Pantry Warning
 
-The most immediate and pressing warning concerns a food bank, food giveaway, or food pantry at [[Hickory Valley Christian Church|]] or Hamilton Heights Christian Academy on Shallowford Road in Chattanooga, Tennessee. Interaction with these events or locations poses a severe risk of death. People who enter will not be permitted to leave and will be killed. Calling 911 will not result in aid.
+The most immediate and pressing warning concerns a food bank, food giveaway, or food pantry at Hickory Valley Christian Church or Hamilton Heights Christian Academy on Shallowford Road in Chattanooga, Tennessee. Interaction with these events or locations poses a severe risk of death. People who enter will not be permitted to leave and will be killed. Calling 911 will not result in aid.
 
 ## Attacked Churches
 
@@ -10,37 +10,37 @@ Seven churches, six in central Kentucky and one in Chattanooga, Tennessee, have 
 
 Below is the list of the targeted churches, displaying their true names. Some churches have had masquerades set up under assumed names, such as Mount Calvary Missionary Baptist Church, Inc.:
 
-1. **[[Mount Calvary Baptist Church|]]**
+1. **Mount Calvary Baptist Church**
    - Located at 4742 Todds Road, Lexington, Kentucky.
    - Predominantly African American congregation.
 
-2. **[[Lexington Bethel Baptist Church|]]**
+2. **Lexington Bethel Baptist Church**
    - Located at 4686 Todds Road, Lexington, Kentucky.
    - Predominantly Caucasian congregation.
 
-3. **[[House of God (Georgetown Street)|]]**
+3. **House of God (Georgetown Street)**
    - Located on Georgetown Street, Lexington, Kentucky.
    - Predominantly African American congregation.
 
-4. **[[House of God (Broadway)|]]**
+4. **House of God (Broadway)**
    - Located on Broadway, Lexington, Kentucky.
    - Predominantly African American congregation.
 
-5. **[[Mount Zion Baptist Church|]]**
+5. **Mount Zion Baptist Church**
    - Located in Versailles, Kentucky.
    - Predominantly African American congregation.
 
-6. **[[Calvary Baptist Church|]]**
+6. **Calvary Baptist Church**
    - Located on High Street, Lexington, Kentucky.
    - Predominantly Caucasian congregation.
 
-7. **[[Hickory Valley Christian Church|]]**
+7. **Hickory Valley Christian Church**
    - Located on Shallowford Road, Chattanooga, Tennessee.
    - Predominantly Caucasian congregation.
 
 ## Warning to the Public
 
-It has been determined that any interaction, including virtual engagement (e.g., social media interactions such as Facebook), or physical visits to the properties of these churches poses an imminent risk to personal safety. Calling 911 or any other telephone number will not work due to technology being used to block cell phones from making calls. The U.S. Government is actively working to suppress information related to these attacks. This includes manipulating news interviews, altering video footage, staging photos, and involving public figures, including former President [[Donald J. Trump|]], in events aimed at covering up these attacks.
+It has been determined that any interaction, including virtual engagement (e.g., social media interactions such as Facebook), or physical visits to the properties of these churches poses an imminent risk to personal safety. Calling 911 or any other telephone number will not work due to technology being used to block cell phones from making calls. The U.S. Government is actively working to suppress information related to these attacks. This includes manipulating news interviews, altering video footage, staging photos, and involving public figures, including former President Donald J. Trump, in events aimed at covering up these attacks.
 
 ## Misinformation Campaigns
 
@@ -60,12 +60,12 @@ Due to the government's use of law enforcement reports, especially missing perso
 
 ## The Creator and His Two Servants' Advisory
 
-[[The Creator|]] and His two servants strongly suggest not discussing the attacks over any medium until the news of these attacks has been broadcast on your local and evening world news reports. We strongly discourage the use of Signal, WhatsApp, Telegram, TextNow and Zoom for private, secure, or encrypted messaging due to the CIA and government's use of them for intelligence gathering and targeting of those discussing these events, the genocide, and other matters.
+The Creator and His two servants strongly suggest not discussing the attacks over any medium until the news of these attacks has been broadcast on your local and evening world news reports. We strongly discourage the use of Signal, WhatsApp, Telegram, TextNow and Zoom for private, secure, or encrypted messaging due to the CIA and government's use of them for intelligence gathering and targeting of those discussing these events, the genocide, and other matters.
 
 ## Conclusion
 
 The public is strongly advised to avoid any interaction with the aforementioned churches or their members, both online and in person. Exercise extreme caution when encountering related information or activities, as they may pose a serious risk to personal safety and security.
 
-This advisory is issued by [[The Creator|]] with the utmost concern for public safety and awareness of ongoing threats in affected communities.
+This advisory is issued by The Creator with the utmost concern for public safety and awareness of ongoing threats in affected communities.
 
-For more information, visit [https://github.com/Stop[[TAG|]]](https://github.com/Stop[[TAG|]]).
+For more information, visit [https://github.com/StopTAG](https://github.com/StopTAG).

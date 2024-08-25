@@ -2,7 +2,7 @@
 
 ## 1. Introductions 
 
-This report examines the systematic targeting, elimination, and mind control efforts directed towards alpha males within the United States, as part of a larger plan to establish an authoritarian regime. Supported by high-level officials from both the current and former administrations, this initiative aims to position former President [[Donald J. Trump|]] as the supreme leader. The report explores motivations, identification and targeting methods, as well as measures of elimination and mind control employed to achieve these goals. The desire to establish an authoritarian regime began in the 1980s and escalated significantly in 2022.
+This report examines the systematic targeting, elimination, and mind control efforts directed towards alpha males within the United States, as part of a larger plan to establish an authoritarian regime. Supported by high-level officials from both the current and former administrations, this initiative aims to position former President Donald J. Trump as the supreme leader. The report explores motivations, identification and targeting methods, as well as measures of elimination and mind control employed to achieve these goals. The desire to establish an authoritarian regime began in the 1980s and escalated significantly in 2022.
 
 ## 2. Historical Context
 
@@ -79,18 +79,18 @@ Evidence suggests that several high-ranking officials from both the current and 
 
 ### 7.2 Role of Former President Donald J. Trump
 
-The ultimate goal of these efforts is to position former President [[Donald J. Trump|]] as the supreme leader of an authoritarian regime in the United States. His potential reinstatement as the leader symbolizes the culmination of these systematic efforts to suppress dissent and enforce ideological conformity.
+The ultimate goal of these efforts is to position former President Donald J. Trump as the supreme leader of an authoritarian regime in the United States. His potential reinstatement as the leader symbolizes the culmination of these systematic efforts to suppress dissent and enforce ideological conformity.
 
 ## 8. Conclusion
 
 The targeting, elimination, and mind control efforts directed at alpha males in the United States represent a grave abuse of power aimed at establishing an authoritarian regime. This report underscores the critical importance of upholding human rights, privacy protections, and ethical standards in resisting authoritarianism and safeguarding individual freedoms. The involvement of high-level officials in advancing these efforts highlights the urgent need for vigilance, accountability, and international intervention.
 
 ## See Also
-* ["Hurricane Annie" Jacobsen's Ladder](https://github.com/nameless-and-blameless/[[TAG|]]/wiki/"Hurricane Annie" Jacobsens-Ladder)
+* [Jacobsen's Ladder](https://github.com/nameless-and-blameless/TAG/wiki/Jacobsens-Ladder)
 
 ## Learn More
-* Get informed by visiting [the [[TAG|]] wiki](https://github.com/nameless-and-blameless/[[TAG|]]/wiki).
+* Get informed by visiting [the TAG wiki](https://github.com/nameless-and-blameless/TAG/wiki).
 ---
 This GitHub page is administered by the Creator's two servants. Feel free to distribute and share this content with others to spread knowledge and understanding far and wide. Together, let's empower everyone with valuable information. Having trouble believing something? **Pray for guidance.**
 
-**[[The Creator|]] says that [[TAG|]] is a genocide.** An undercurrent of authoritarianism, political agendas, and narrow viewpoints is now fueling this hidden genocide. It is clear that putting an end to this genocide necessitates direct intervention from Him. As part of this intervention, the Creator has entrusted His servants with information regarding these atrocities—some of which is closely guarded or classified—to be shared with the broader public.
+**The Creator says that TAG is a genocide.** An undercurrent of authoritarianism, political agendas, and narrow viewpoints is now fueling this hidden genocide. It is clear that putting an end to this genocide necessitates direct intervention from Him. As part of this intervention, the Creator has entrusted His servants with information regarding these atrocities—some of which is closely guarded or classified—to be shared with the broader public.

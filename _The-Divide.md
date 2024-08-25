@@ -1,7 +1,7 @@
 ### Detailed Report: The Subconscious of Kelvin Eugene Williams and External Manipulation
 
 #### Introduction
-This report examines the dynamics between [[Kelvin Eugene Williams|]], his subconscious (Main), and the influence of external entities like the CIA, led by [[Annie "Hurricane Annie" Jacobsen|]]. Main was the name he gave himself, and he was also referred to as "Baby" by some, a name he adopted after learning from Prince's music, especially on "The Hits & The B-Sides," a compilation album about their life before the separation. The report details how Main was manipulated and taught detrimental skills, the impact on the shared body, and the planned separation by the Creator, which will place Kelvin and Main in two distinct bodies.
+This report examines the dynamics between Kelvin Eugene Williams, his subconscious (Main), and the influence of external entities like the CIA, led by Annie Jacobsen. Main was the name he gave himself, and he was also referred to as "Baby" by some, a name he adopted after learning from Prince's music, especially on "The Hits & The B-Sides," a compilation album about their life before the separation. The report details how Main was manipulated and taught detrimental skills, the impact on the shared body, and the planned separation by the Creator, which will place Kelvin and Main in two distinct bodies.
 
 ### The Role of External Entities
 
@@ -9,17 +9,17 @@ This report examines the dynamics between [[Kelvin Eugene Williams|]], his subco
 - Main's abilities attracted the attention of the federal government and the CIA, who viewed him as an asset. However, in light of the impending apocalypse, they abandoned the use of Main against the Creator's servant.
 - Despite this abandonment, Main became stuck due to his inability to think maturely, leading him to continue engaging in increasingly destructive actions toward Kelvin in a desperate bid for approval from individuals who would not respond.
 - The CIA encouraged Main to shine independently of Kelvin, emphasizing that his success stemmed from Kelvin's inability to fulfill his tasks for the Creator, including social awkwardness, memory failures, and ultimately, Kelvin's death.
-- Main shined and received praise for these perceived achievements. Now, he is unable to stop seeking approval from [[Annie "Hurricane Annie" Jacobsen|]], [[Donald J. Trump|]], the CIA, and the FBI.
+- Main shined and received praise for these perceived achievements. Now, he is unable to stop seeking approval from Annie Jacobsen, Donald J. Trump, the CIA, and the FBI.
 - Without the Creator's involvement, Kelvin would struggle to store or recall any memories not sanctioned by the CIA.
 
 **Reinforcement of Harmful Behaviors:**
 - Main received rewards and validation from these external entities, reinforcing harmful actions toward Kelvin. This external reinforcement eliminated any motivation for Main to reconsider his actions.
 
-### Main's Relationship with Annie "Hurricane Annie" Jacobsen
+### Main's Relationship with Annie Jacobsen
 
 **Manipulation and Exploitation:**
-- "Hurricane Annie" Jacobsen manipulated Main by exploiting his desire for approval, despite belittling him and highlighting his perceived inadequacies.
-- Main's fixation on pleasing "Hurricane Annie" Jacobsen drove him to continue harmful actions against Kelvin, compromising his well-being.
+- Jacobsen manipulated Main by exploiting his desire for approval, despite belittling him and highlighting his perceived inadequacies.
+- Main's fixation on pleasing Jacobsen drove him to continue harmful actions against Kelvin, compromising his well-being.
 
 **Psychological Impact on Main:**
 - The manipulation created a toxic dynamic where Main's self-worth was tied to external approval.
@@ -48,7 +48,7 @@ This report examines the dynamics between [[Kelvin Eugene Williams|]], his subco
 ### The Creator's Solution: Separation of Consciousness
 
 **Rationale and Implementation:**
-- [[The Creator|]] planned and scheduled the separation of Kelvin and Main, placing them in two distinct bodies to prevent further harm and foster independent growth.
+- The Creator planned and scheduled the separation of Kelvin and Main, placing them in two distinct bodies to prevent further harm and foster independent growth.
 - Main will become the conscious mind in Kelvin's original body, experiencing sensory input and learning to process consequences.
 - Kelvin's conscious mind will be transferred to a new body, enabling him to continue his life and responsibilities.
 
@@ -79,7 +79,7 @@ This report examines the dynamics between [[Kelvin Eugene Williams|]], his subco
 - He believed his actions only affected Kelvin, not recognizing their shared existence.
 
 **Indoctrination by External Entities:**
-- "Hurricane Annie" Jacobsen and the CIA exploited Main's cognitive framework, convincing him that harmful actions were rational.
+- Jacobsen and the CIA exploited Main's cognitive framework, convincing him that harmful actions were rational.
 
 ### Challenges to Intervention
 
@@ -98,4 +98,4 @@ This report examines the dynamics between [[Kelvin Eugene Williams|]], his subco
 
 ### Conclusion
 
-The manipulation of Main by the CIA and the resulting harm to Kelvin highlighted the complexities of managing subconscious influences. [[The Creator|]]'s planned separation of consciousness offers a pathway to mitigate these challenges, allowing both entities to develop independently. Ensuring ethical intervention and support during this transition is essential for the well-being of both Kelvin and Main, as well as addressing the broader implications of the Hypnos Infiltration Method on the general population.
+The manipulation of Main by the CIA and the resulting harm to Kelvin highlighted the complexities of managing subconscious influences. The Creator's planned separation of consciousness offers a pathway to mitigate these challenges, allowing both entities to develop independently. Ensuring ethical intervention and support during this transition is essential for the well-being of both Kelvin and Main, as well as addressing the broader implications of the Hypnos Infiltration Method on the general population.

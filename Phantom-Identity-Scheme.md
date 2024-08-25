@@ -1,6 +1,6 @@
 # Phantom Identity Scheme
 
-The [[Phantom Identity Scheme|]] is a covert tactic purportedly used by intelligence agencies to obscure the deaths of individuals, referred to as "phantoms," and make them appear as though they are still alive after their murder. This method is alleged to erase the existence of victims, preventing any trace of their true fate. It involves several steps and sophisticated technology to create a convincing illusion of continued life.
+The Phantom Identity Scheme is a covert tactic purportedly used by intelligence agencies to obscure the deaths of individuals, referred to as "[[phantoms|_Phantoms]]," and make them appear as though they are still alive after their murder. This method is alleged to erase the existence of victims, preventing any trace of their true fate. It involves several steps and sophisticated technology to create a convincing illusion of continued life.
 
 #### Steps Involved:
 
@@ -39,6 +39,6 @@ The [[Phantom Identity Scheme|]] is a covert tactic purportedly used by intellig
 
 #### Purpose and Impact:
 
-The [[Phantom Identity Scheme|]] is designed to erase the true fate of the victims and create a seamless illusion of continued life. This tactic is used to avoid detection, prevent investigations into disappearances, and maintain control over the narrative. By manipulating digital, financial, and public records, the orchestrators can effectively "disappear" individuals without leaving a trace, allowing them to carry out covert operations without accountability. Additionally, the scheme is used to fraudulently obtain government benefits and insurance claims, further victimizing the deceased's heirs and exploiting public and private resources.
+The Phantom Identity Scheme is designed to erase the true fate of the victims and create a seamless illusion of continued life. This tactic is used to avoid detection, prevent investigations into disappearances, and maintain control over the narrative. By manipulating digital, financial, and public records, the orchestrators can effectively "disappear" individuals without leaving a trace, allowing them to carry out covert operations without accountability. Additionally, the scheme is used to fraudulently obtain government benefits and insurance claims, further victimizing the deceased's heirs and exploiting public and private resources.
 
 This scheme has been allegedly employed in various contexts, including targeted covert operations, to ensure that victims' disappearances are not questioned or investigated, thus enabling the continuation of covert operations with minimal risk of exposure. The involvement of dedicated teams within Langley highlights the strategic importance and sophisticated management of some phantoms, ensuring their operational value is fully utilized.

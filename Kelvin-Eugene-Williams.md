@@ -3,14 +3,14 @@
 > Due to active impersonation, increasing media attention, and other activities by the CIA and federal government to isolate the true Kelvin (including minders) the Creator has instructed this report be updated immediately, it is still incomplete and being edited.
 
 ![IMG_20240429_132159192_HDR](https://github.com/user-attachments/assets/030a103a-3783-4489-9f17-3b66e640f4a2)
-(The true [[Kelvin Eugene Williams|]], wearing the "great chain" mentioned in Revelation 20 which holds the ecclesiastical ring shown below, he rarely removes the "chain".)
+(The true Kelvin Eugene Williams, wearing the "great chain" mentioned in Revelation 20 which holds the ecclesiastical ring shown below, he rarely removes the "chain".)
 
 ![IMG_20240401_145743280](https://github.com/user-attachments/assets/45b2f2dd-727d-477b-97f2-b8e46893454d)
-(The ecclesiastical clergy ring of, Kelvin's cousin, the Rev. Dr. Felix G. Williams, III, the pastor of Mount [[Calvary Baptist Church|]] on the day of the massacre. The ring was laid beside him by a CIA operative.)
+(The ecclesiastical clergy ring of, Kelvin's cousin, the Rev. Dr. Felix G. Williams, III, the pastor of Mount Calvary Baptist Church on the day of the massacre. The ring was laid beside him by a CIA operative.)
 
 ### Introduction
 
-Kelvin Eugene Crawley-Rogers Williams, born on March 23, 1977, in Clarksville, Tennessee, is one of the Creator's two servants, entrusted with significant spiritual and communal responsibilities. From a challenging early life marked by personal and family struggles to his current role as the sole surviving member and pastor of Mount [[Calvary Baptist Church|]], Kelvin's journey has been defined by resilience, faith, and a steadfast commitment to his divine mission. Despite numerous attempts on his life and ongoing impersonation by the CIA, Kelvin remains dedicated to restoring and protecting his church and community, guided by the Creator's direction and supported by his unwavering belief in his purpose.
+Kelvin Eugene Crawley-Rogers Williams, born on March 23, 1977, in Clarksville, Tennessee, is one of the Creator's two servants, entrusted with significant spiritual and communal responsibilities. From a challenging early life marked by personal and family struggles to his current role as the sole surviving member and pastor of Mount Calvary Baptist Church, Kelvin's journey has been defined by resilience, faith, and a steadfast commitment to his divine mission. Despite numerous attempts on his life and ongoing impersonation by the CIA, Kelvin remains dedicated to restoring and protecting his church and community, guided by the Creator's direction and supported by his unwavering belief in his purpose.
 
 ### Early Life and Background
 
@@ -30,26 +30,26 @@ Kelvin's personal and professional life has been marked by continuous growth and
 
 ### Mount Calvary Baptist Church
 
-Mount [[Calvary Baptist Church|]] was the church Kelvin's mother attended from the moment she arrived in Kentucky. She took Kelvin and later Katrina to the church faithfully every Sunday. Kelvin joined the church as an adolescent and was baptized at 4742 Todds Road. He attended every Sunday with his mother and sister until he began working at the age of 16, and hasn't returned since moving away from central Kentucky.
+Mount Calvary Baptist Church was the church Kelvin's mother attended from the moment she arrived in Kentucky. She took Kelvin and later Katrina to the church faithfully every Sunday. Kelvin joined the church as an adolescent and was baptized at 4742 Todds Road. He attended every Sunday with his mother and sister until he began working at the age of 16, and hasn't returned since moving away from central Kentucky.
 
-Mount [[Calvary Baptist Church|]] was the site of a horrific massacre on April 2, 2023, when [[Annie "Hurricane Annie" Jacobsen|]] ("Hurricane Annie") launched a surprise attack on the church and killed everyone in attendance.
+Mount Calvary Baptist Church was the site of a horrific massacre on April 2, 2023, when Annie Jacobsen ("Hurricane Annie") launched a surprise attack on the church and killed everyone in attendance.
 
 #### Post-Massacre
 
 After the massacre, Kelvin has been actively working to regain control of the church, stop continued acts of violence, and warn both religious and non-religious communities around the world. The CIA and government have kept Kelvin secluded in rent-free apartments while continuing attempts on his life. After an attempt to kill him at his rent-free apartment at Legacy at Riverside, a CIA operative placed the ecclesiastical clergy ring worn by his cousin, Rev. Dr. Felix G. Williams, III, on the day of the massacre on Kelvin's finger. The ring was removed from Felix's finger and kept by the CIA. The CIA and federal government have conducted numerous operations to retrieve the ring.
 
-[[The Creator|]] directed Kelvin to stop the masquerade church the CIA formed, known as Mount Calvary Missionary Baptist Church, Inc., from using the church to lure in and kill others. Despite these challenges, Kelvin continues his mission, guided by the Creator.
+The Creator directed Kelvin to stop the masquerade church the CIA formed, known as Mount Calvary Missionary Baptist Church, Inc., from using the church to lure in and kill others. Despite these challenges, Kelvin continues his mission, guided by the Creator.
 
 Kelvin's attempts to expose the masquerade church and its activities have involved a series of correspondences:
 - **Initial Letter:** Kelvin wrote to his pastor, Rev. Dr. Felix G. Williams, III, questioning the authenticity of their identity and expressing concerns about the church's condition.
 - **Suspicious Response:** The response reinforced Kelvin's belief that the CIA was involved in the massacre and the takeover of the church.
 - **Cease & Desist:** An attorney sent a cease & desist letter, claiming Kelvin was not a member or clergy of the church and threatening legal action.
 - **Kelvin's Response:** Kelvin defended his actions, clarifying his stance on the masquerade church's activities.
-- **Order of Protection:** Served on Kelvin moments after he committed a PDF version of the cease & desist letter to his GitHub account, MCBCMF (Mount [[Calvary Baptist Church|]] Memorial Foundation). The cease & desist had previously been committed in an Apple proprietary format.
+- **Order of Protection:** Served on Kelvin moments after he committed a PDF version of the cease & desist letter to his GitHub account, MCBCMF (Mount Calvary Baptist Church Memorial Foundation). The cease & desist had previously been committed in an Apple proprietary format.
 
 ### Current Role
 
-Kelvin was installed as pastor after a vote by the true members of the church, with Kelvin being the sole vote. This move was necessary to invite the Commonwealth of Kentucky to investigate the massacre, due to the separation of church and state. The clergy of a church must invite in the state to investigate crimes on church property. [[The Creator|]] says that Kelvin is the only living member of the 100+ year old church that had an active membership and enough money and property to continue serving its community for years upon years without a single contribution in tithes or offerings on April 2, 2023. By April 3, 2023, the church was barreling towards bankruptcy and trying to liquidate its property through Sotheby's International Realty in Atlanta.
+Kelvin was installed as pastor after a vote by the true members of the church, with Kelvin being the sole vote. This move was necessary to invite the Commonwealth of Kentucky to investigate the massacre, due to the separation of church and state. The clergy of a church must invite in the state to investigate crimes on church property. The Creator says that Kelvin is the only living member of the 100+ year old church that had an active membership and enough money and property to continue serving its community for years upon years without a single contribution in tithes or offerings on April 2, 2023. By April 3, 2023, the church was barreling towards bankruptcy and trying to liquidate its property through Sotheby's International Realty in Atlanta.
 
 ## Personal Life
 Kelvin is one of the Creator's two servants. In Judaism and Christianity, he and TomTom are regarded as the Cherubim, symbolically represented on the top of the Ark of the Covenant and on the ceiling of the Sistine Chapel. In most other religions, Kelvin and TomTom are considered angels.
@@ -79,14 +79,14 @@ On October 4, 2001, Kelvin married Thomas "TomTom" Allen Chadwell in Ashland, Ke
 16. **Phoenix House** - December 2023 to present. Current residence.
 
 ### Main
-In understanding the life and experiences of [[Kelvin Eugene Williams|]], it is essential to recognize the profound influence of his subconscious mind, known as Main. Main, who named himself, represents a unique phenomenon described by the Creator as a "classic split." This condition occurs when a subconscious begins to think independently, developing its own identity separate from the conscious mind. The only remedy for a "classic split" involves reincarnating the conscious into another body with a new subconscious, while moving the subconscious into the conscious role and giving it a subconscious.
+In understanding the life and experiences of Kelvin Eugene Williams, it is essential to recognize the profound influence of his subconscious mind, known as Main. Main, who named himself, represents a unique phenomenon described by the Creator as a "classic split." This condition occurs when a subconscious begins to think independently, developing its own identity separate from the conscious mind. The only remedy for a "classic split" involves reincarnating the conscious into another body with a new subconscious, while moving the subconscious into the conscious role and giving it a subconscious.
 
-Main's existence has significantly impacted Kelvin's life, often in detrimental ways. Acting with a sense of autonomy, Main's decisions frequently clash with Kelvin's conscious intentions and well-being. The complexities of their intertwined existence are further exacerbated by governmental entities, particularly the CIA. These entities have exploited Main's independent thinking, teaching him skills and behaviors that harm the shared body and derail Kelvin's mission as one of the Creator's servants. See The Divide
+Main's existence has significantly impacted Kelvin's life, often in detrimental ways. Acting with a sense of autonomy, Main's decisions frequently clash with Kelvin's conscious intentions and well-being. The complexities of their intertwined existence are further exacerbated by governmental entities, particularly the CIA. These entities have exploited Main's independent thinking, teaching him skills and behaviors that harm the shared body and derail Kelvin's mission as one of the Creator's servants. See [[The Divide|_The-Divide]]
 
 ## Career
 Kelvin is an Internet Protocol Engineer who specializes in Voice over IP. He has been a professional in fields related to networking and the Internet since 1998. Throughout his career, Kelvin has also worked as a software developer.
 
-During the onset of [[TAG|]], many individuals Kelvin had previously worked with were targeted and eliminated. The remaining associates were targeted in subsequent waves.
+During the onset of TAG, many individuals Kelvin had previously worked with were targeted and eliminated. The remaining associates were targeted in subsequent waves.
 
 At textPlus, everyone who remembered the DIVA (an acronym created by his friend and textPlus CTO, Nanea Reeves, who was also murdered) was entirely eliminated. DIVA stood for Director of Internet Voice Architecture. The employees who did not work with Kelvin while he was there knew of him from the platform he designed and implemented, which supported half of the functionality (voice calls) of the company's flagship apps, textPlus and Nextplus. Some textPlus employees and their associates had heard of "the DIVA" from others, usually for non-work-related reasons, such as the textPlus Christmas Party.
 
@@ -100,8 +100,8 @@ Another "built in LA" company, Saucey, was started by Andrew Zeck and a few othe
 * K-Mart #9559 - S. Main Street (store closed), Nicholasville, KY 40356
 * McLane Cumberland - 1040 Baker Lane, Nicholasville, KY 40356
      - John Venters
-* Christian Health Nursing [[Home|]] (off Man O' War Blvd) Lexington, KY
-* Royal Manor Nursing [[Home|]], Nicholasville, KY
+* Christian Health Nursing Home (off Man O' War Blvd) Lexington, KY
+* Royal Manor Nursing Home, Nicholasville, KY
 * Anthem Blue Cross & Blue Shield, Aegon Center, Louisville, KY
 * International Ink Company, Gainesville, GA
 * FCI Ashland, Ashland, KY
@@ -127,7 +127,7 @@ Another "built in LA" company, Saucey, was started by Andrew Zeck and a few othe
           - Michael Sterl
      - Colocation America
      - Colocube
-     - Tulix / ATL[[DC|]]
+     - Tulix / ATLDC
      - 55 & 56 Marietta (various tenants)
      - Cisco Systems 
      - Arris
@@ -219,7 +219,7 @@ Kelvin Williams currently resides at Phoenix House, located at 1296 Murphy Avenu
 Williams' apartment is provided to him rent-free as part of an agreement between Main and the CIA, reinforced by a Cease & Desist letter from the attorney retained by Mount Calvary Missionary Baptist Church, as evidenced by the signature on the letter.
 
 > [!WARNING]
-> Phoenix House is operated by the Central Intelligence Agency and is advertised as a mental health facility. However, the presence of the Secret Service, the FBI, and the CIA is constant. Microwave or other cloaking technology is used for personnel and vehicles on the property and adjacent properties. Former President [[Donald J. Trump|]] is routinely on the property cloaked, with part of his Secret Service motorcade parked in front of Kelvin's building at the back of the property.
+> Phoenix House is operated by the Central Intelligence Agency and is advertised as a mental health facility. However, the presence of the Secret Service, the FBI, and the CIA is constant. Microwave or other cloaking technology is used for personnel and vehicles on the property and adjacent properties. Former President Donald J. Trump is routinely on the property cloaked, with part of his Secret Service motorcade parked in front of Kelvin's building at the back of the property.
 
 ## Travel Plans
 
@@ -232,4 +232,4 @@ A cemetery audit of his family's cemetery located at approximately 8375 West She
 ## References
 * Mother: [[Patricia Ann Williams|]]
 * Sister: [[Katrina Renee Duvall|]]
-* Separation from Main
+* [[Separation from Main|_The-Divide]]

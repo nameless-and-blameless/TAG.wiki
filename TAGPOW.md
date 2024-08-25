@@ -5,7 +5,7 @@
 
 ---
 
-The [[TAG|]]-POW (The American Genocide - Place of Worship) attacks represent a series of meticulously executed assaults on various places of worship. Each attack has displayed tactics described in [[Annie "Hurricane Annie" Jacobsen|]]'s book "Surprise, Kill, Vanish." This chilling method, involving sudden assaults, execution-style killings, and the meticulous disposal of evidence, follows the clandestine playbook "Hurricane Annie" Jacobsen outlined, showcasing the dark capabilities of covert operations in silencing perceived threats and erasing their existence without a trace.
+The TAG-POW (The American Genocide - Place of Worship) attacks represent a series of meticulously executed assaults on various places of worship. Each attack has displayed tactics described in Annie Jacobsen's book "Surprise, Kill, Vanish." This chilling method, involving sudden assaults, execution-style killings, and the meticulous disposal of evidence, follows the clandestine playbook Jacobsen outlined, showcasing the dark capabilities of covert operations in silencing perceived threats and erasing their existence without a trace.
 
 ### Additional Tactics Utilized
 
@@ -19,10 +19,10 @@ The [[TAG|]]-POW (The American Genocide - Place of Worship) attacks represent a 
 
 ### Summary of Incidents
 
-1. **Mount [[Calvary Baptist Church|]]**
+1. **[[Mount Calvary Baptist Church|]]**
    - **Location:** 4742 Todds Road, Lexington, Kentucky
    - **Congregation:** Predominantly African American
-   - **Target Reason:** Longtime church of Patricia Ann Crawley-Rogers Williams and her two children, one of them being one of the Creator's two servants, [[Kelvin Eugene Williams|]].
+   - **Target Reason:** Longtime church of Patricia Ann Crawley-Rogers Williams and her two children, one of them being one of the Creator's two servants, Kelvin Eugene Williams.
    - **Attack Details:**
      - **Date:** April 2, 2023
      - **Operatives:** 60 men (Caucasian, Latino, Asian)
@@ -37,7 +37,7 @@ The [[TAG|]]-POW (The American Genocide - Place of Worship) attacks represent a 
 2. **[[Lexington Bethel Baptist Church|]]**
    - **Location:** 4686 Todds Road, Lexington, Kentucky
    - **Congregation:** Predominantly Caucasian
-   - **Target Reason:** Neighboring church of Mount [[Calvary Baptist Church|]], a delegation of which visited Mount Calvary after the attack to express concern. They found a damaged sanctuary and impersonators. "Hurricane Annie" Jacobsen decided to attack them.
+   - **Target Reason:** Neighboring church of Mount Calvary Baptist Church, a delegation of which visited Mount Calvary after the attack to express concern. They found a damaged sanctuary and impersonators. Jacobsen decided to attack them.
    - **Attack Details:**
      - **Date:** May 2023
      - **Operatives:** 75 men (Caucasian, Latino, Asian)
@@ -48,24 +48,24 @@ The [[TAG|]]-POW (The American Genocide - Place of Worship) attacks represent a 
      - **Execution Location:** Sanctuary
      - **Damage:** Multiple walls riddled with bullet holes, carpeting and upholstery bloodstained.
 
-3. **House of God (Georgetown Street)**
+3. **[[House of God (Georgetown Street)|]]**
    - **Location:** Georgetown Street, Lexington, Kentucky
    - **Congregation:** Predominantly African American
-   - **Target Reason:** Was the church where Mount [[Calvary Baptist Church|]]'s longtime Minister of Music & Organist was a member.
+   - **Target Reason:** Was the church where Mount Calvary Baptist Church's longtime Minister of Music & Organist was a member.
    - **Attack Details:**
      - **Date:** May 2023
      - **Operatives:** 75 men (Caucasian, Latino, Asian)
      - **Execution Method:** High-intensity assault
      - **Execution Weapon:** Chainsaw
-     - **Body Disposal Method:** Dissolution (at Mount [[Calvary Baptist Church|]])
+     - **Body Disposal Method:** Dissolution (at Mount Calvary Baptist Church)
      - **Casualties:** 300+
      - **Execution Location:** Sanctuary
      - **Damage:** Multiple walls with bullet holes, carpeting and upholstery bloodstained.
 
-4. **House of God (Broadway)**
+4. **[[House of God (Broadway)|]]**
    - **Location:** Broadway, Lexington, Kentucky
    - **Congregation:** Predominantly African American
-   - **Target Reason:** "Hurricane Annie" Jacobsen targeted after a delegation paid a visit to the House of God (Georgetown Street) after they were attacked in a show of concern.
+   - **Target Reason:** Jacobsen targeted after a delegation paid a visit to the House of God (Georgetown Street) after they were attacked in a show of concern.
    - **Attack Details:**
      - **Date:** May 2023
      - **Operatives:** 50 black males recruited by Danny Taylor
@@ -79,7 +79,7 @@ The [[TAG|]]-POW (The American Genocide - Place of Worship) attacks represent a 
 5. **[[Mount Zion Baptist Church|]]**
    - **Location:** Georgetown, Kentucky
    - **Congregation:** Predominantly African American
-   - **Target Reason:** "Hurricane Annie" Jacobsen preemptively attacked them believing there was a stronger affiliation with Mount [[Calvary Baptist Church|]].
+   - **Target Reason:** Jacobsen preemptively attacked them believing there was a stronger affiliation with Mount Calvary Baptist Church.
    - **Attack Details:**
      - **Date:** June 2023
      - **Operatives:** 60 men (Caucasian, Latino, Asian)
@@ -93,7 +93,7 @@ The [[TAG|]]-POW (The American Genocide - Place of Worship) attacks represent a 
 6. **[[Calvary Baptist Church|]]**
    - **Location:** High Street, Lexington, Kentucky
    - **Congregation:** Predominantly Caucasian
-   - **Target Reason:** [[The Creator|]] says ""Hurricane Annie" Jacobsen's speed-induced paranoia." Basis: Patricia Ann Crawley-Rogers Williams had Kelvin enrolled in the church's daycare/preschool program in the early 1980's.
+   - **Target Reason:** The Creator says "Jacobsen's speed-induced paranoia." Basis: Patricia Ann Crawley-Rogers Williams had Kelvin enrolled in the church's daycare/preschool program in the early 1980's.
    - **Attack Details:**
      - **Date:** May 12, 2023
      - **Operatives:** 50 black males recruited by Danny Taylor
@@ -117,4 +117,4 @@ The [[TAG|]]-POW (The American Genocide - Place of Worship) attacks represent a 
      - **Casualties:** 1000+
      - **Execution Location:** Gymnasium
      - **Damage:** Minimal damage remains in sanctuary due to execution location (gymnasium).
-     - **Cover-Up:** Trump Media Interviews
+     - **Cover-Up:** [[Trump Media Interviews|Donald-J.-Trump#cover-up-activities]]

@@ -1,6 +1,6 @@
 # Tactics Utilized in The American Genocide (TAG) Operations
 
-This wiki entry provides a comprehensive overview of the tactics employed in [[TAG|]] (The American Genocide) operations. Each tactic is listed in alphabetical order with detailed descriptions.
+This wiki entry provides a comprehensive overview of the tactics employed in TAG (The American Genocide) operations. Each tactic is listed in alphabetical order with detailed descriptions.
 
 ---
 
@@ -64,7 +64,7 @@ The Hypnos Infiltration Method is a highly sophisticated approach to covert inte
 #### Phantom Identity Scheme
 
 **Overview:**
-The [[Phantom Identity Scheme|]] is a covert tactic used to hide the deaths of murder victims. It is employed after targeted killings of individuals or in mass killings when there is a need to conceal the entire death toll. The scheme makes victims appear alive on paper only and is used to deplete all assets and holdings of the victims before sometimes erasing their entire existence.
+The Phantom Identity Scheme is a covert tactic used to hide the deaths of murder victims. It is employed after targeted killings of individuals or in mass killings when there is a need to conceal the entire death toll. The scheme makes victims appear alive on paper only and is used to deplete all assets and holdings of the victims before sometimes erasing their entire existence.
 
 **Steps Involved:**
 1. **Digital Manipulation:**
@@ -102,11 +102,11 @@ The [[Phantom Identity Scheme|]] is a covert tactic used to hide the deaths of m
 - **Avoid Detection:** Prevents investigations into disappearances.
 - **Control Narrative:** Maintains control over the narrative and ensures operational secrecy.
 - **Exploit Assets:** Allows the exploitation of the victim's assets and benefits.
-- **Conceal Death Toll:** Used in conjunction with other tactics to hide the death toll in [[TAG|]] operations.
+- **Conceal Death Toll:** Used in conjunction with other tactics to hide the death toll in TAG operations.
 
 **Conclusion:**
-The [[Phantom Identity Scheme|]] is a sophisticated method to erase the true fate of victims and create a seamless illusion of continued life. This allows intelligence agencies to carry out covert operations without accountability and exploit the victim's assets and benefits, furthering their objectives.
+The Phantom Identity Scheme is a sophisticated method to erase the true fate of victims and create a seamless illusion of continued life. This allows intelligence agencies to carry out covert operations without accountability and exploit the victim's assets and benefits, furthering their objectives.
 
 ---
 
-These detailed descriptions provide an in-depth look into the tactics employed in [[TAG|]] operations, highlighting the sophisticated and often ethically questionable methods used to maintain operational secrecy and control.
+These detailed descriptions provide an in-depth look into the tactics employed in TAG operations, highlighting the sophisticated and often ethically questionable methods used to maintain operational secrecy and control.

@@ -3,7 +3,7 @@
 **Overview:**  
 The Tri-State Crematorium scandal was a cover-up story fabricated by the Central Intelligence Agency (CIA). The true nature of the property is far more sinister—it is nothing more than a modern-day Auschwitz and remains in use today.
 
-**[[The Creator|]]'s Truth:**  
+**The Creator's Truth:**  
 According to the Creator, the bodies found at the Tri-State Crematorium were not the result of negligence or mismanagement but were victims who comprise the death toll in the ongoing American genocide. These deaths were orchestrated by the Central Intelligence Agency and their associates. The property served as a site for these executions, and the official story was crafted to divert attention from this horrific reality.
 
 **Current Status of the Property:**  

@@ -7,15 +7,15 @@ _“A massacre is the killing of a large number of people, especially those who 
 
  ![IMG_0117](https://github.com/Mission23/Mission23/assets/140252803/5b61181a-de0c-4cf3-be46-9bb34b398e55) 
 
-Mount [[Calvary Baptist Church|]] is a small church on Todds Road in remote Lexington, Kentucky is the site of the first massacre of an entire congregation inside of a church in US history. The massacre began during Sunday morning worship services on April 2nd, 2023 when everyone in attendance, 127 people were killed. 
+Mount Calvary Baptist Church is a small church on Todds Road in remote Lexington, Kentucky is the site of the first massacre of an entire congregation inside of a church in US history. The massacre began during Sunday morning worship services on April 2nd, 2023 when everyone in attendance, 127 people were killed. 
 
-Mount [[Calvary Baptist Church|]] is the lifelong church of one of the Creator's servants, [[Kelvin Eugene Williams|]]. The pastor of Mount [[Calvary Baptist Church|]] is Kelvin's cousin, the Rev. Dr. Felix G. Williams, III. 
+Mount Calvary Baptist Church is the lifelong church of one of the Creator's servants, Kelvin Eugene Williams. The pastor of Mount Calvary Baptist Church is Kelvin's cousin, the Rev. Dr. Felix G. Williams, III. 
 
-The massacre was the first massacre of a church's congregation in [[[TAG|]] (The American Genocide)](https://github.com/[[TAG|]]IsNoGame/[[TAG|]])
+The massacre was the first massacre of a church's congregation in [TAG (The American Genocide)](https://github.com/TAGIsNoGame/TAG)
 
 ## Location 
 
-Mount [[Calvary Baptist Church|]] is located at 4742 Todds Road in Lexington, KY. The church is in a remote area of Lexington with very low traffic and very few, if any, routine police patrols. The location of Mount [[Calvary Baptist Church|]] almost makes it ideal for such a massacre. The church’s address conveys urban area, however, if Fayette county were any other county, the church would be in a rural suburb called Pricetown (see [Google Maps](https://maps.app.goo.gl/nZgjiHDMm8bGsM2e7?g_st=ic)).  Lexington is unique in that the city of Lexington spans every square inch of Fayette county.
+Mount Calvary Baptist Church is located at 4742 Todds Road in Lexington, KY. The church is in a remote area of Lexington with very low traffic and very few, if any, routine police patrols. The location of Mount Calvary Baptist Church almost makes it ideal for such a massacre. The church’s address conveys urban area, however, if Fayette county were any other county, the church would be in a rural suburb called Pricetown (see [Google Maps](https://maps.app.goo.gl/nZgjiHDMm8bGsM2e7?g_st=ic)).  Lexington is unique in that the city of Lexington spans every square inch of Fayette county.
 
 
 
@@ -29,7 +29,7 @@ Around 1:30am on the morning of the attack, Kelvin was arrested in Riverdale, Ge
 
 
 
-The alleged incident occurred at the Texaco, and while walking back to his apartment, Kelvin walked past a police officer driving slowly on GA-85. As Kelvin turned onto Howard St, the officer pulled up behind him and turned on the lights. Kelvin was questioned, arrested and taken to [[Clayton County|]] Jail.  Kelvin had multiple attempts made on his life inside the jail. 
+The alleged incident occurred at the Texaco, and while walking back to his apartment, Kelvin walked past a police officer driving slowly on GA-85. As Kelvin turned onto Howard St, the officer pulled up behind him and turned on the lights. Kelvin was questioned, arrested and taken to Clayton County Jail.  Kelvin had multiple attempts made on his life inside the jail. 
 
 
 
@@ -37,7 +37,7 @@ The next morning Kelvin was awaken and told he was being transported to DeKalb c
 
 
 
-According to the Creator, [[Annie "Hurricane Annie" Jacobsen|]] arrived at Mount [[Calvary Baptist Church|]] around 11:45 am. "Hurricane Annie" Jacobsen was welcomed in by the ushers and found a seat in the rear of the church. "Hurricane Annie" Jacobsen focused mainly on her mobile phone. 
+According to the Creator, Annie Jacobsen arrived at Mount Calvary Baptist Church around 11:45 am. Jacobsen was welcomed in by the ushers and found a seat in the rear of the church. Jacobsen focused mainly on her mobile phone. 
 
 
 
@@ -49,7 +49,7 @@ Kelvin contacted Tracy Thompson of Elizabeth Foundation and asked her if she cou
 
 
 
-After Thompson received the call from Kelvin, she sent a message to "Hurricane Annie" Jacobsen advising that Kelvin was now secured at DeKalb County Detention Center. "Hurricane Annie" Jacobsen then sent a message to the supervisor of the group outside. The group made up of approximately fifty men and one woman were dressed in all black, few were actual CIA employees, and almost none knew they would be attacking a church. 
+After Thompson received the call from Kelvin, she sent a message to Jacobsen advising that Kelvin was now secured at DeKalb County Detention Center. Jacobsen then sent a message to the supervisor of the group outside. The group made up of approximately fifty men and one woman were dressed in all black, few were actual CIA employees, and almost none knew they would be attacking a church. 
 
 
 
@@ -65,11 +65,11 @@ The group that was waiting outside came from the rear parking lot and gathered o
 
 
 
-![floorplan.png](https://github.com/serviCreator/[[TAG|]]/assets/155787787/6c64dc8c-53ee-4e5b-9d57-3f260584ef40)
+![floorplan.png](https://github.com/serviCreator/TAG/assets/155787787/6c64dc8c-53ee-4e5b-9d57-3f260584ef40)
 
 
 
-"Hurricane Annie" Jacobsen got up from her seat in the sanctuary and went outside and met up with the team gathering in front of the church. Within the sanctuary, congregants noticed men amassing outside the windows on the western side of the church that runs along Pricetown Lane and in front of the church through opened windows. It gave the congregants that seen it the sense that the church was being surrounded, unnerving some. 
+Jacobsen got up from her seat in the sanctuary and went outside and met up with the team gathering in front of the church. Within the sanctuary, congregants noticed men amassing outside the windows on the western side of the church that runs along Pricetown Lane and in front of the church through opened windows. It gave the congregants that seen it the sense that the church was being surrounded, unnerving some. 
 
 
 
@@ -77,11 +77,11 @@ Most of the congregation jumped to its feet when they heard the noise from the g
 
 
 
-"Hurricane Annie" Jacobsen had obtained a bullhorn outside and announced that she absolutely hated the sermon and that everyone in the church needed to die. 
+Jacobsen had obtained a bullhorn outside and announced that she absolutely hated the sermon and that everyone in the church needed to die. 
 
 
 
-The individuals who were in the anterooms in the back of the church, opened the doors to the sanctuary with their shotguns at the ready, and the group that had amassed in the vestibule loudly entered the sanctuary. They hurled racial slurs that made the congregation realize that their entrance was not any law enforcement action. After the group's entrance, "Hurricane Annie" Jacobsen left the church and went to an area hotel.
+The individuals who were in the anterooms in the back of the church, opened the doors to the sanctuary with their shotguns at the ready, and the group that had amassed in the vestibule loudly entered the sanctuary. They hurled racial slurs that made the congregation realize that their entrance was not any law enforcement action. After the group's entrance, Jacobsen left the church and went to an area hotel.
 
 
 
@@ -95,13 +95,13 @@ Many in the congregation attempted to call 911 from their mobile phones and thei
 
 Several of the CIA's personnel also attempted to call 911 when they realized they were launching an attack on a congregation during their worship services. 
 
-"Hurricane Annie" Jacobsen had directed that the utilization of the [[Emergency Services Interruption Tactic|]] begin about ten minutes prior to the bus carrying the operatives arrived at the church.
+Jacobsen had directed that the utilization of the [[Emergency Services Interruption Tactic|]] begin about ten minutes prior to the bus carrying the operatives arrived at the church.
 
 Inside, the normally peaceful sanctuary became chaotic and terrifying for the congregation almost immediately as the CIA’s personnel acted as instructed.  They raped, pillaged and otherwise terrorized the congregation. Parents did everything to shield their children from the things going on around them. 
 
 
 
-In the remote church, far from routine police patrols and while following the orders of [[Annie "Hurricane Annie" Jacobsen|]] the CIA’s personnel began killing. Members of the congregation were taken to the front of the church and beheaded using chainsaws at the piano and organ’s benches. 
+In the remote church, far from routine police patrols and while following the orders of Annie Jacobsen the CIA’s personnel began killing. Members of the congregation were taken to the front of the church and beheaded using chainsaws at the piano and organ’s benches. 
 
 
 
@@ -119,7 +119,7 @@ The initial operation is referred to by the CIA and others as “Frying Chicken.
 
 ### Mount Calvary Missionary Baptist Church, Inc.
 
-In May 2024 the CIA formed Mount Calvary Missionary Baptist Church, Inc. a charade church with a reported address of of 4743 Todds Road in Lexington. Videos produced by the charade and posted on its Facebook page (see warnings) clearly show the interior of Mount [[Calvary Baptist Church|]] at 4742 Todds Road.
+In May 2024 the CIA formed Mount Calvary Missionary Baptist Church, Inc. a charade church with a reported address of of 4743 Todds Road in Lexington. Videos produced by the charade and posted on its Facebook page (see warnings) clearly show the interior of Mount Calvary Baptist Church at 4742 Todds Road.
 
 
 
@@ -127,13 +127,13 @@ The sanctuary shows evidence of damages from the massacre and a shoddy restorati
 
 
 
-![iMarkup_20240415_083932](https://github.com/9413d5ff2a0b4f237a264010b65350e7/[[TAG|]]/assets/159488374/cde6a2bc-4f77-45c7-91a3-3d2181cf52f6)
+![iMarkup_20240415_083932](https://github.com/9413d5ff2a0b4f237a264010b65350e7/TAG/assets/159488374/cde6a2bc-4f77-45c7-91a3-3d2181cf52f6)
 
-1. Mount [[Calvary Baptist Church|]]'s altar has been removed and replaced with a lesser quality one that is missing the words "Do This" from its inscription. It's also built to fit between the two rear-facing pews.
+1. Mount Calvary Baptist Church's altar has been removed and replaced with a lesser quality one that is missing the words "Do This" from its inscription. It's also built to fit between the two rear-facing pews.
 
-2. Mount [[Calvary Baptist Church|]]'s lecter was replaced with an lectern of a much lesser quality wood.
+2. Mount Calvary Baptist Church's lecter was replaced with an lectern of a much lesser quality wood.
 
-3. This mirrored window is unique to Mount [[Calvary Baptist Church|]] it provides a view into the sanctuary from the pastor's office. It was used to positively verify the church's sanctuary.
+3. This mirrored window is unique to Mount Calvary Baptist Church it provides a view into the sanctuary from the pastor's office. It was used to positively verify the church's sanctuary.
 
 4. The walls behind the choir stands which have historically been bare now display mission statements and cheap wire crosses.
 
@@ -145,7 +145,7 @@ The sanctuary shows evidence of damages from the massacre and a shoddy restorati
 
 9. Secondary choir stand - This choir stand was also completely removed and rebuilt to a much lower quality. It has been seen used by the musicians.
 
-![FB_IMG_1715662367939](https://github.com/[[TAG|]]IsNoGame/[[TAG|]]/assets/159488374/68f0cb71-ddf7-4ddf-b7bf-607681ca01ba)
+![FB_IMG_1715662367939](https://github.com/TAGIsNoGame/TAG/assets/159488374/68f0cb71-ddf7-4ddf-b7bf-607681ca01ba)
 
 
 #### Missionary
