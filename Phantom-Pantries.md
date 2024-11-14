@@ -41,10 +41,6 @@ While these organizations are not interested in genocide and do not seek to elim
 
 The tables in this section detail Phantom Pantry operations, providing comprehensive information about the church properties used, dates of operation, operatives involved, transportation details, and the number of victims. 
 
-* Operatives: "Inmates" indicates that inmates were used as perpetrators. They were offered vacated sentences or sentence reductions in exchange for assisting the government but were typically eliminated at the end of the operation.
-
-* Victims: The number of victims executed during the operation. If operatives were also eliminated as part of the operation, the total will be reported as: Victims / Operatives.
-
 #### Hosted by TAG Orchestrators
 
 | Church                           | Dates         | Transportation | Perpetrators      | Victims   |
@@ -55,6 +51,10 @@ The tables in this section detail Phantom Pantry operations, providing comprehen
 | Mount Zion Baptist Church        | August 2024   | School Bus     | CIA             | 200+      |
 | Mount Zion Baptist Church        | September 2024| School Bus     | CIA             | 500+      |
 
+* Operatives: "Inmates" indicates that inmates were used as perpetrators. They were offered vacated sentences or sentence reductions in exchange for assisting the government but were typically eliminated at the end of the operation.
+
+* Victims: The number of victims executed during the operation. If operatives were also eliminated as part of the operation, the total will be reported as: Victims / Operatives.
+
 #### Hosted by Other Orchestrators
 
 | Church                           | Dates         | Transportation | Orchestratora     | Victims   |
@@ -63,5 +63,5 @@ The tables in this section detail Phantom Pantry operations, providing comprehen
 | Mount Zion Baptist Church        | November 2024 | None     | Magog         | 1,095      |
 
 * **Orchestratora**: "Gog" and "Magog" are not the names used by these groups; rather, they are the names used internally by the Creator and His two servants to refer to them.
-* **PerPerpetrators**: The perpetrators for Non-TAG orchestrations are typically affiliated with the orchestrator, while inmate perpetrators are exclusive to TAG orchestrations.
+* **Perpetrators**: The perpetrators for Non-TAG orchestrations are typically affiliated with the orchestrator, while inmate perpetrators are exclusive to TAG orchestrations.
 
